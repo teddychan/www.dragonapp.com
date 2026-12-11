@@ -1,5 +1,20 @@
 [
   {
+    "version": "2.20.2",
+    "date": "2026-12-11",
+    "notes": {
+      "en": "倉頡 wildcard candidates now list common characters first. · A 倉頡 code with *, such as 廿*木, now lists the most common characters first in both 三代倉頡 and 五代倉頡. With 三代倉頡 the list used to follow code order, which put 藥 on page 8. A code typed in full keeps Yahoo! KeyKey’s order.",
+      "es": "Los candidatos de 倉頡 con comodín muestran primero los caracteres más comunes. · Un código de 倉頡 con *, como 廿*木, muestra ahora primero los caracteres más comunes, tanto en 三代倉頡 como en 五代倉頡. Con 三代倉頡 la lista seguía el orden de los códigos, y 藥 quedaba en la página 8. Un código escrito completo conserva el orden de Yahoo! KeyKey.",
+      "fr": "Les candidats 倉頡 avec joker affichent d’abord les caractères courants. · Un code 倉頡 avec *, comme 廿*木, affiche désormais d’abord les caractères les plus courants, en 三代倉頡 comme en 五代倉頡. En 三代倉頡, la liste suivait l’ordre des codes et 藥 se trouvait en page 8. Un code saisi en entier garde l’ordre de Yahoo! KeyKey.",
+      "ja": "倉頡のワイルドカード候補が、よく使う文字から並ぶようになりました。 · 廿*木 のように * を含む倉頡コードでは、三代倉頡・五代倉頡のどちらでも、よく使う文字が先に並ぶようになりました。三代倉頡ではこれまでコード順に並んでいたため、藥 は 8 ページ目にありました。コードをすべて入力した場合は、これまでどおり Yahoo! KeyKey の順序です。",
+      "ko": "倉頡 와일드카드 후보가 자주 쓰는 문자부터 표시됩니다. · 廿*木처럼 *가 들어간 倉頡 코드는 三代倉頡과 五代倉頡 모두에서 자주 쓰는 문자가 먼저 표시됩니다. 三代倉頡에서는 지금까지 코드 순서로 표시되어 藥이 8페이지에 있었습니다. 코드를 모두 입력하면 지금처럼 Yahoo! KeyKey의 순서를 따릅니다.",
+      "ru": "Кандидаты 倉頡 с подстановочным знаком теперь начинаются с самых частых символов. · Код 倉頡 со знаком *, например 廿*木, теперь сначала показывает самые частые символы — и в 三代倉頡, и в 五代倉頡. В 三代倉頡 список шёл в порядке кодов, и 藥 оказывался на 8-й странице. Полностью набранный код сохраняет порядок Yahoo! KeyKey.",
+      "zh-Hans": "仓颉通配符候选字改为常用字优先。 · 输入含通配符（*）的仓颉码（例如 廿*木）时，三代仓颉和五代仓颉都会先列出常用字。三代仓颉以往按字码排列，藥 要翻到第 8 页。完整输入的字码仍保持 Yahoo! KeyKey 原本的顺序。",
+      "zh-Hant": "倉頡萬用字元的候選字改為常用字優先。 · 輸入含萬用字元（*）的倉頡碼（例如 廿*木）時，三代倉頡和五代倉頡都會先列出常用字。三代倉頡以往依字碼排列，藥 要翻到第 8 頁。完整輸入的字碼仍維持 Yahoo! KeyKey 原本的順序。"
+    },
+    "url": "https://github.com/teddychan/yahoo-keykey-2-macos/releases/tag/v2.20.2"
+  },
+  {
     "version": "2.20.1",
     "date": "2026-11-10",
     "notes": {
@@ -102,19 +117,5 @@
       "zh-Hant": "倉頡和速成現在也可以列出字根開頭與你輸入相同的字，輸入「竹」也會出現「我」。此設定預設關閉。 · 一般 ▸ 輸入方式新增「顯示字根開頭相同的字」設定，預設關閉。開啟後，在倉頡或速成中輸入「竹」也會列出「我」（竹手戈），就像輸入「竹*」一樣。字根完全相同的字仍排在最前面，所以空白鍵照樣輸入「竹」，其餘的字可用方向鍵或 Page Down 翻頁查看。"
     },
     "url": "https://github.com/teddychan/yahoo-keykey-2-macos/releases/tag/v2.17.0"
-  },
-  {
-    "version": "2.16.3",
-    "date": "2026-11-03",
-    "notes": {
-      "en": "A key that Yahoo! KeyKey 2 has no use for no longer lands on top of the character you are still typing in 倉頡, 速成 and 注音. The character is finished first, then the key does its normal job. 拼音 already worked this way. · In 倉頡, 速成 and 注音, pressing a comma, Tab, Shift+1 or a similar key while a character was still being composed put that key in place of the marked character, and the next Space then added the character after it. The character you were typing is now finished first, using the first candidate on screen, and then the key does its normal job. A comma comes out in its full-width form when Full-width punctuation is on, and Tab and the arrow keys go to the app.",
-      "es": "Una tecla que Yahoo! KeyKey 2 no usa ya no se escribe encima del carácter que aún estás componiendo en 倉頡, 速成 y 注音. Primero se termina el carácter y después la tecla hace lo suyo. 拼音 ya funcionaba así. · En 倉頡, 速成 y 注音, al pulsar una coma, Tab, Mayús+1 u otra tecla parecida mientras se componía un carácter, esa tecla ocupaba el lugar del carácter marcado y el siguiente Espacio añadía el carácter después de ella. Ahora el carácter que escribías se termina primero, con el primer candidato en pantalla, y después la tecla hace lo suyo. La coma sale en su forma de ancho completo cuando Puntuación de ancho completo está activada, y Tab y las flechas pasan a la aplicación.",
-      "fr": "Une touche que Yahoo! KeyKey 2 n’utilise pas ne se pose plus sur le caractère que vous êtes encore en train de composer en 倉頡, 速成 et 注音. Le caractère est d’abord terminé, puis la touche fait son travail habituel. 拼音 fonctionnait déjà ainsi. · En 倉頡, 速成 et 注音, appuyer sur une virgule, Tab, Maj+1 ou une touche semblable pendant la composition d’un caractère mettait cette touche à la place du caractère marqué, et l’Espace suivant ajoutait le caractère après elle. Le caractère en cours est maintenant terminé d’abord, avec le premier candidat affiché, puis la touche fait son travail habituel. La virgule apparaît en pleine largeur quand Ponctuation pleine largeur est activée, et Tab et les flèches passent à l’application.",
-      "ja": "倉頡・速成・注音で、Yahoo! KeyKey 2 が使わないキーが、入力中の文字の上に入ってしまうことがなくなりました。先に入力中の文字を確定し、そのあとでキーが通常どおり働きます。拼音は以前からこの動作でした。 · 倉頡・速成・注音で、文字を組み立てている途中にカンマ、Tab、Shift+1 などを押すと、そのキーが下線付きの文字の代わりに入り、次にスペースを押すと文字がそのあとに追加されていました。現在は、先に入力中の文字を画面上の最初の候補で確定し、そのあとでキーが通常どおり働きます。「全角の句読点」がオンのときはカンマが全角で入力され、Tab と矢印キーはアプリに渡されます。",
-      "ko": "倉頡, 速成, 注音에서 Yahoo! KeyKey 2가 쓰지 않는 키가 조합 중인 글자 위에 들어가는 문제가 사라졌습니다. 먼저 조합 중인 글자를 확정한 다음 그 키가 평소처럼 동작합니다. 拼音은 이전부터 이렇게 동작했습니다. · 倉頡, 速成, 注音에서 글자를 조합하는 도중에 쉼표, Tab, Shift+1 같은 키를 누르면 그 키가 표시된 글자 자리에 들어갔고, 이어서 스페이스를 누르면 글자가 그 뒤에 추가되었습니다. 이제는 조합 중이던 글자를 화면의 첫 번째 후보로 먼저 확정한 다음 그 키가 평소처럼 동작합니다. 「전각 문장 부호」가 켜져 있으면 쉼표는 전각으로 입력되고, Tab과 방향키는 앱으로 전달됩니다.",
-      "zh-Hans": "在仓颉、速成与注音中，Yahoo! KeyKey 2 用不到的按键，不会再盖在你正在组字的字上。现在会先确认正在组的字，再让这个按键照常作用。拼音原本就是这样。 · 修正在仓颉、速成与注音中，组字途中按下逗号、Tab、Shift+1 等按键时，该按键会取代已标记的字，接着按空格键又会把字加在它后面的问题。现在会先用屏幕上的第一个候选字确认正在组的字，再让按键照常作用：开启「全角标点」时逗号会以全角输出，Tab 与方向键则交给应用程序。",
-      "zh-Hant": "在倉頡、速成與注音中，Yahoo! KeyKey 2 用不到的按鍵，不會再蓋在你正在組字的字上。現在會先確認正在組的字，再讓這個按鍵照常作用。拼音原本就是這樣。 · 修正在倉頡、速成與注音中，組字途中按下逗號、Tab、Shift+1 等按鍵時，該按鍵會取代已標記的字，接著按空白鍵又會把字加在它後面的問題。現在會先用螢幕上的第一個候選字確認正在組的字，再讓按鍵照常作用：開啟「全形標點」時逗號會以全形輸出，Tab 與方向鍵則交給應用程式。"
-    },
-    "url": "https://github.com/teddychan/yahoo-keykey-2-macos/releases/tag/v2.16.3"
   }
 ]
