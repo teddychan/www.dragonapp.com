@@ -138,10 +138,10 @@
   },
   "privacy": {
     "title": "Dragon App — 私隱政策",
-    "description": "Dragon App 的私隱政策：本網站基於同意的流量分析如何運作，以及 ClipMenu 2、Yahoo! KeyKey 2 和 Ice 2 Mac 應用程式如何處理你的資料（它們把資料保留在你的裝置上）。",
+    "description": "Privacy policy for Dragon App: how this website's consent-based analytics works, how the ClipMenu 2, Yahoo! KeyKey 2, and Ice 2 Mac apps handle your data (they keep it on your device), and what the Award Flight app and web page keep and share.",
     "p_updated": "最後更新：2026 年 12 月 12 日",
     "p_h1": "私隱政策",
-    "p_lead": "Dragon App 是一家重建經典 macOS 應用程式的小型獨立工作室。本政策說明本網站與我們的應用程式會處理哪些資料。簡而言之：應用程式會把你的資料保留在你自己的裝置上，本網站則使用注重私隱、基於同意的流量分析。",
+    "p_lead": "Dragon App is a small independent studio that rebuilds classic macOS apps. This policy explains what data this website and our apps handle. In short: the Mac apps keep your data on your own device, Award Flight shares the seat data its users find, and this website uses privacy-first, consent-based analytics.",
     "p_site_h2": "本網站（www.dragonapp.com）",
     "p_site_p1": "我們使用 Google Analytics 了解本網站的使用情況——例如人們造訪了哪些應用頁面。它在 <strong>Google Consent Mode（同意模式）</strong>下運行，因此：",
     "p_site_li1": "在你於 Cookie 橫幅中選擇<strong>全部接受</strong>之前，不會儲存任何分析或廣告 Cookie。",
