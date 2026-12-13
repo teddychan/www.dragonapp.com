@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- Items are added per release, newest first, each signed with the shared Dragon EdDSA key (sign_update). -->
     <item>
+      <title>HandFree 3.3.0</title>
+      <pubDate>Sun, 13 Dec 2026 15:36:13 +0000</pubDate>
+      <link>https://github.com/teddychan/www.dragonapp.com/releases/tag/handfree-macos-v3.3.0</link>
+      <sparkle:version>283</sparkle:version>
+      <sparkle:shortVersionString>3.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/teddychan/www.dragonapp.com/releases/download/handfree-macos-v3.3.0/HandFree-3.3.0.zip" type="application/octet-stream" sparkle:edSignature="RsWsh5LetxaHcLImknvHLEmvEBWvpgPpjI9U7qFWfy0U6AYtxAYrnpWqw9Oyuw23KqJzOB+J2MF2Dst7DWuZBQ==" length="2624364"/>
+    </item>
+    <item>
       <title>HandFree 3.2.1</title>
       <pubDate>Sun, 13 Dec 2026 09:01:55 +0000</pubDate>
       <link>https://github.com/teddychan/www.dragonapp.com/releases/tag/handfree-macos-v3.2.1</link>
