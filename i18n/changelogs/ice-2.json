@@ -1,5 +1,20 @@
 [
   {
+    "version": "3.2.0",
+    "date": "2026-12-13",
+    "notes": {
+      "en": "Fixes for the Menu Bar Items list and Launch at login. · Setting a hidden item to Show in Menu Bar Items no longer makes its row disappear for several seconds or move in the list. · If Launch at login is off while a request to launch Ice 2 at login still waits for approval in System Settings, Ice 2 now cancels that request, so approving it later no longer starts Ice 2 at login.",
+      "es": "Correcciones en la lista Elementos de la barra de menús y en Abrir al iniciar sesión. · Al poner un elemento oculto en Mostrar en Elementos de la barra de menús, su fila ya no desaparece durante varios segundos ni cambia de posición en la lista. · Si Abrir al iniciar sesión está desactivado mientras una solicitud para abrir Ice 2 al iniciar sesión sigue esperando aprobación en Ajustes del Sistema, Ice 2 ahora cancela esa solicitud, así que aprobarla más tarde ya no abre Ice 2 al iniciar sesión.",
+      "fr": "Corrections pour la liste Éléments de la barre des menus et pour Lancer à l'ouverture de session. · Lorsque vous réglez un élément masqué sur Afficher dans Éléments de la barre des menus, sa ligne ne disparaît plus pendant plusieurs secondes et ne change plus de place dans la liste. · Si Lancer à l'ouverture de session est désactivé alors qu’une demande de lancement d’Ice 2 à l’ouverture de session attend encore une autorisation dans Réglages Système, Ice 2 annule désormais cette demande : l’autoriser plus tard ne lance plus Ice 2 à l’ouverture de session.",
+      "ja": "メニューバー項目のリストと「ログイン時に起動」の不具合を修正しました。 · メニューバー項目で非表示の項目を「表示」に戻しても、その行が数秒間消えたり、リスト内で位置が変わったりしなくなりました。 · 「ログイン時に起動」がオフなのに、ログイン時に Ice 2 を起動する要求がシステム設定で承認待ちのままになっている場合、Ice 2 がその要求を取り消すようになりました。後から承認しても、ログイン時に Ice 2 が起動することはありません。",
+      "ko": "메뉴 막대 항목 목록과 로그인 시 실행 관련 문제를 수정했습니다. · 메뉴 막대 항목에서 숨긴 항목을 보기로 바꿔도 해당 행이 몇 초 동안 사라지거나 목록에서 위치가 바뀌지 않습니다. · 로그인 시 실행이 꺼져 있는데 로그인 시 Ice 2를 실행하는 요청이 시스템 설정에서 아직 승인을 기다리고 있으면, 이제 Ice 2가 그 요청을 취소합니다. 나중에 승인해도 로그인 시 Ice 2가 실행되지 않습니다.",
+      "ru": "Исправления в списке «Объекты строки меню» и в параметре «Запускать при входе в систему». · Если в списке «Объекты строки меню» вернуть скрытому объекту значение «Показать», его строка больше не пропадает на несколько секунд и не перемещается в списке. · Если параметр «Запускать при входе в систему» выключен, а запрос на запуск Ice 2 при входе ещё ждёт одобрения в Системных настройках, Ice 2 теперь отменяет этот запрос, и его последующее одобрение больше не запускает Ice 2 при входе в систему.",
+      "zh-Hans": "修正了菜单栏项目列表和“登录时启动”的问题。 · 在菜单栏项目中将隐藏的项目改回“显示”后，该行不会再消失几秒钟或在列表中换位置。 · 如果“登录时启动”已关闭，而让 Ice 2 在登录时启动的请求仍在系统设置中等待批准，Ice 2 现在会取消该请求，之后批准它也不会再让 Ice 2 在登录时启动。",
+      "zh-Hant": "修正了選單列項目列表和「登入時啟動」的問題。 · 在選單列項目中將隱藏的項目改回「顯示」後，該列不會再消失幾秒鐘或在列表中換位置。 · 如果「登入時啟動」已關閉，而讓 Ice 2 在登入時啟動的要求仍在系統設定中等待批准，Ice 2 現在會取消該要求，之後批准它也不會再讓 Ice 2 在登入時啟動。"
+    },
+    "url": "https://github.com/teddychan/ice-2-macos/releases/tag/v3.2.0"
+  },
+  {
     "version": "3.1.3",
     "date": "2026-12-09",
     "notes": {
@@ -103,20 +118,5 @@
       "zh-Hant": "針對 macOS 27 的小更新，讓 Ice 2 選單中的圖像重新顯示。 · 在 macOS 27 上，Ice 2 的選單再次顯示圖像，從「搜尋選單列項目」到「結束 Ice 2」都有。"
     },
     "url": "https://github.com/teddychan/ice-2-macos/releases/tag/v2.17.0"
-  },
-  {
-    "version": "2.16.3",
-    "date": "2026-11-03",
-    "notes": {
-      "en": "Ice 2 now speaks Russian, error messages follow the language you chose, and Show on hover works again on macOS 27.2. · Ice 2 is now available in Russian. · Error messages, such as when a menu bar item can't be moved or a layout profile can't be applied, now appear in the language you chose instead of always in English. · On macOS 27.2, Show on hover works again when you point at an empty part of the menu bar. · On macOS 27, the Remove menu bar background switch is replaced by a note pointing to Show menu bar background in System Settings > Menu Bar, which does the same thing.",
-      "es": "Ice 2 ya habla ruso, los mensajes de error siguen el idioma que elegiste y Mostrar al pasar el cursor vuelve a funcionar en macOS 27.2. · Ice 2 ya está disponible en ruso. · Los mensajes de error, por ejemplo cuando no se puede mover un elemento de la barra de menús o aplicar un perfil de disposición, ahora aparecen en el idioma que elegiste en lugar de siempre en inglés. · En macOS 27.2, Mostrar al pasar el cursor vuelve a funcionar al apuntar a una zona vacía de la barra de menús. · En macOS 27, el interruptor Quitar el fondo de la barra de menús se sustituye por una nota que remite a Mostrar fondo de la barra de menús en Ajustes del Sistema > Barra de menús, que hace lo mismo.",
-      "fr": "Ice 2 parle désormais russe, les messages d'erreur suivent la langue choisie et Afficher au survol fonctionne à nouveau sur macOS 27.2. · Ice 2 est désormais disponible en russe. · Les messages d'erreur, par exemple quand un élément de la barre des menus ne peut pas être déplacé ou qu'un profil de disposition ne peut pas être appliqué, s'affichent désormais dans la langue choisie et non plus toujours en anglais. · Sur macOS 27.2, Afficher au survol fonctionne à nouveau quand vous pointez une zone vide de la barre des menus. · Sur macOS 27, l'interrupteur Supprimer l'arrière-plan de la barre des menus est remplacé par une note qui renvoie à Afficher l'arrière-plan de la barre des menus dans Réglages Système > Barre des menus, qui fait la même chose.",
-      "ja": "Ice 2 がロシア語に対応し、エラーメッセージが選んだ言語で表示されるようになりました。macOS 27.2 で「ホバーで表示」も再び動作します。 · Ice 2 がロシア語に対応しました。 · メニューバー項目を移動できないときやレイアウトプロファイルを適用できないときなどのエラーメッセージが、常に英語ではなく、選んだ言語で表示されるようになりました。 · macOS 27.2 で、メニューバーの空いている部分にポインタを置いたときに「ホバーで表示」が再び動作するようになりました。 · macOS 27 では、「メニューバーの背景を削除」スイッチの代わりに、同じ働きをするシステム設定 > メニューバーの「メニューバーの背景を表示」を案内するメモを表示するようになりました。",
-      "ko": "Ice 2가 러시아어를 지원하고, 오류 메시지가 선택한 언어로 표시되며, macOS 27.2에서 ‘포인터를 올리면 표시’가 다시 작동합니다. · 이제 Ice 2를 러시아어로 사용할 수 있습니다. · 메뉴 막대 항목을 이동할 수 없거나 레이아웃 프로필을 적용할 수 없을 때와 같은 오류 메시지가 항상 영어가 아니라 선택한 언어로 표시됩니다. · macOS 27.2에서 메뉴 막대의 빈 부분에 포인터를 올렸을 때 ‘포인터를 올리면 표시’가 다시 작동합니다. · macOS 27에서는 메뉴 막대 배경 제거 스위치 대신, 같은 기능을 하는 시스템 설정 > 메뉴 막대의 메뉴 막대 배경 보기를 안내하는 메모가 표시됩니다.",
-      "ru": "Ice 2 теперь говорит по-русски, сообщения об ошибках показываются на выбранном языке, а «Показывать при наведении» снова работает в macOS 27.2. · Ice 2 теперь доступен на русском языке. · Сообщения об ошибках, например когда не удаётся переместить элемент строки меню или применить профиль расположения, теперь показываются на выбранном языке, а не всегда на английском. · В macOS 27.2 функция «Показывать при наведении» снова срабатывает, когда указатель находится на пустой части строки меню. · В macOS 27 вместо переключателя «Убрать фон строки меню» показана подсказка о параметре «Показывать фон строки меню» в разделе «Системные настройки» > «Строка меню», который делает то же самое.",
-      "zh-Hans": "Ice 2 现已支持俄语，错误信息会以你选择的语言显示，“悬停时显示”在 macOS 27.2 上也再次生效。 · Ice 2 现已支持俄语。 · 错误信息（例如无法移动菜单栏项目或无法应用布局配置时）现在会以你选择的语言显示，而不是总显示英文。 · 在 macOS 27.2 上，将指针放在菜单栏的空白处时，“悬停时显示”再次生效。 · 在 macOS 27 上，“移除菜单栏背景”开关改为一条提示，指向“系统设置”>“菜单栏”中作用相同的“显示菜单栏背景”。",
-      "zh-Hant": "Ice 2 現已支援俄文，錯誤訊息會以你選擇的語言顯示，「停留時顯示」在 macOS 27.2 上也再次生效。 · Ice 2 現已支援俄文。 · 錯誤訊息（例如無法移動選單列項目或無法套用版面設定檔時）現在會以你選擇的語言顯示，而不是總是顯示英文。 · 在 macOS 27.2 上，將指標停在選單列的空白處時，「停留時顯示」再次生效。 · 在 macOS 27 上，「移除選單列背景」開關改為一則提示，指向「系統設定」>「選單列」中作用相同的「顯示選單列背景」。"
-    },
-    "url": "https://github.com/teddychan/ice-2-macos/releases/tag/v2.16.3"
   }
 ]

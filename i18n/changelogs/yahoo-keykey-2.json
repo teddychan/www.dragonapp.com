@@ -1,5 +1,20 @@
 [
   {
+    "version": "2.22.0",
+    "date": "2026-12-13",
+    "notes": {
+      "en": "Add your own 聯想 phrases, and 聯想 now offers more phrases after each character. · My associated phrases: write your own 聯想 phrases in a text file, one per line, such as 雪糕. They come first in the 聯想 list, though a built-in phrase you pick often can still move above them. Settings ▸ General has Open File, Show in Finder and Reload; the file is ~/Library/Application Support/YahooKeyKey2/我的聯想詞.txt. Turn on “Use only my phrases” to see only yours. · 聯想 now offers up to 60 phrases after each character instead of 20, so words such as 亞裔 and 西醫 appear.",
+      "es": "Puedes añadir tus propias frases asociadas (聯想), y ahora aparecen más tras cada carácter. · Mis frases asociadas: escribe tus propias frases de 聯想 en un archivo de texto, una por línea, por ejemplo 雪糕. Aparecen primero en la lista de 聯想, aunque una frase integrada que eliges a menudo puede quedar por encima. En Ajustes ▸ General tienes Abrir archivo, Mostrar en el Finder y Volver a cargar; el archivo está en ~/Library/Application Support/YahooKeyKey2/我的聯想詞.txt. Activa «Usar solo mis frases» para ver solo las tuyas. · 聯想 ofrece ahora hasta 60 frases por carácter en lugar de 20, así que aparecen palabras como 亞裔 y 西醫.",
+      "fr": "Vous pouvez ajouter vos propres expressions associées (聯想), et chaque caractère en propose davantage. · Mes expressions associées : écrivez vos propres expressions 聯想 dans un fichier texte, une par ligne, par exemple 雪糕. Elles apparaissent en tête de la liste 聯想, même si une expression intégrée que vous choisissez souvent peut passer devant. Dans Réglages ▸ Général, utilisez Ouvrir le fichier, Afficher dans le Finder et Recharger ; le fichier se trouve dans ~/Library/Application Support/YahooKeyKey2/我的聯想詞.txt. Activez « Utiliser uniquement mes expressions » pour ne voir que les vôtres. · 聯想 propose désormais jusqu’à 60 expressions par caractère au lieu de 20 : des mots comme 亞裔 et 西醫 apparaissent.",
+      "ja": "自分の連想語を追加できるようになり、1 文字あたりの連想候補も増えました。 · 「自分の連想語」を追加しました。テキストファイルに 1 行に 1 語句（例：「雪糕」）を書くと、連想候補の先頭に表示されます（よく選ぶ内蔵の語句がその上に来ることもあります）。設定の「一般」で「ファイルを開く」「Finder に表示」「再読み込み」を使えます。ファイルの場所は ~/Library/Application Support/YahooKeyKey2/我的聯想詞.txt です。「自分の語句だけを使う」をオンにすると、自分の語句だけが表示されます。 · 連想候補が 1 文字あたり最大 20 個から 60 個に増え、「亞裔」「西醫」なども表示されるようになりました。",
+      "ko": "나만의 연상 구절을 추가할 수 있고, 글자마다 연상 후보가 더 많아졌습니다. · '나의 연상 구절'이 추가되었습니다. 텍스트 파일에 한 줄에 구절 하나씩(예: 雪糕) 쓰면 연상 후보 맨 앞에 표시됩니다(자주 고르는 내장 구절이 그보다 앞에 올 수도 있습니다). 설정의 '일반'에서 '파일 열기', 'Finder에서 보기', '다시 불러오기'를 사용할 수 있습니다. 파일 위치는 ~/Library/Application Support/YahooKeyKey2/我的聯想詞.txt입니다. '내 구절만 사용'을 켜면 내 구절만 표시됩니다. · 연상 후보가 글자당 최대 20개에서 60개로 늘어 亞裔, 西醫 같은 단어도 표시됩니다.",
+      "ru": "Можно добавить свои ассоциативные фразы (聯想), а после каждого иероглифа теперь предлагается больше фраз. · Мои ассоциативные фразы: запишите свои фразы 聯想 в текстовый файл, по одной в строке, например 雪糕. Они показываются в начале списка 聯想, хотя встроенная фраза, которую вы часто выбираете, может оказаться выше. В настройках, в разделе «Основные», есть кнопки «Открыть файл», «Показать в Finder» и «Загрузить снова»; файл находится в ~/Library/Application Support/YahooKeyKey2/我的聯想詞.txt. Включите «Только мои фразы», чтобы видеть только свои. · 聯想 теперь предлагает до 60 фраз на иероглиф вместо 20, поэтому появляются такие слова, как 亞裔 и 西醫.",
+      "zh-Hans": "可以加入自己的联想词，每个字的联想词也更多了。 · 新增「我的联想词」：在文本文件中每行写一个词语（例如「雪糕」），这些词语会排在联想列表最前面（常选的内置词语仍可能排得更前）。在设置 ▸ 通用 中可以「打开文件」「在访达中显示」和「重新载入」；文件位于 ~/Library/Application Support/YahooKeyKey2/我的聯想詞.txt。开启「只用我的词语」后只列出你的词语。 · 每个字的联想词由最多 20 个增加到 60 个，亞裔、西醫 等词语现在也会出现。",
+      "zh-Hant": "可以加入自己的聯想詞，每個字的聯想詞也更多了。 · 新增「我的聯想詞」：在文字檔中每行寫一個詞語（例如「雪糕」），這些詞語會排在聯想清單最前面（常選的內建詞語仍可能排得更前）。在設定 ▸ 一般 中可以「開啟檔案」「在 Finder 中顯示」和「重新載入」；檔案位於 ~/Library/Application Support/YahooKeyKey2/我的聯想詞.txt。開啟「只用我的詞語」後只列出你的詞語。 · 每個字的聯想詞由最多 20 個增加到 60 個，亞裔、西醫 等詞語現在也會出現。"
+    },
+    "url": "https://github.com/teddychan/yahoo-keykey-2-macos/releases/tag/v2.22.0"
+  },
+  {
     "version": "2.21.0",
     "date": "2026-12-13",
     "notes": {
@@ -103,20 +118,5 @@
       "zh-Hant": "檢查更新現在使用 App 目前的網址。Yahoo! KeyKey 2 的其他部分沒有變動。 · Yahoo! KeyKey 2 現在透過 App 目前的網址檢查更新。其他方面沒有變動。輸入、候選字清單、設定和學習資料的表現與 2.18.0 完全相同。"
     },
     "url": "https://github.com/teddychan/yahoo-keykey-2-macos/releases/tag/v2.18.1"
-  },
-  {
-    "version": "2.18.0",
-    "date": "2026-11-03",
-    "notes": {
-      "en": "Yahoo! KeyKey 2 is now available in Russian. Choose Русский under Settings… ▸ General ▸ Language and Settings switches right away, without a restart. · Russian. Every Yahoo! KeyKey 2 setting and hint is translated, and so are the About, What's New, Updates, Backup & Restore and Uninstall panes. With Language set to Automatic, a Mac that uses Russian shows Yahoo! KeyKey 2 in Russian on its own. The mode names 倉頡, 速成, 注音 and 拼音 stay in Chinese, as in every other language.",
-      "es": "Yahoo! KeyKey 2 ya está disponible en ruso. Elige Русский en Ajustes… ▸ General ▸ Idioma y los ajustes cambian de idioma al momento, sin reiniciar. · Ruso. Todos los ajustes y explicaciones de Yahoo! KeyKey 2 están traducidos, igual que los paneles Acerca de, Novedades, Actualizaciones, Copia de seguridad y Desinstalar. Si Idioma está en Automático y tu Mac usa el ruso, Yahoo! KeyKey 2 aparece en ruso sin hacer nada más. Los nombres de los modos 倉頡, 速成, 注音 y 拼音 siguen en chino, como en los demás idiomas.",
-      "fr": "Yahoo! KeyKey 2 est désormais disponible en russe. Choisissez Русский dans Réglages… ▸ Général ▸ Langue : les réglages changent de langue aussitôt, sans redémarrage. · Russe. Tous les réglages et toutes les explications de Yahoo! KeyKey 2 sont traduits, de même que les sections À propos, Nouveautés, Mises à jour, Sauvegarde et Désinstaller. Si Langue est réglée sur Automatique et que votre Mac est en russe, Yahoo! KeyKey 2 s’affiche en russe de lui-même. Les noms des modes 倉頡, 速成, 注音 et 拼音 restent en chinois, comme dans toutes les autres langues.",
-      "ja": "Yahoo! KeyKey 2 がロシア語に対応しました。設定… ▸ 一般 ▸ 言語 で「Русский」を選ぶと、再起動しなくてもすぐに切り替わります。 · ロシア語に対応しました。Yahoo! KeyKey 2 の設定項目と説明のほか、情報、新機能、アップデート、バックアップと復元、アンインストールの各画面も翻訳されています。言語が「自動」で Mac の言語がロシア語の場合は、自動的にロシア語で表示されます。倉頡、速成、注音、拼音のモード名は、ほかの言語と同じく中国語のままです。",
-      "ko": "Yahoo! KeyKey 2가 이제 러시아어를 지원합니다. 설정… ▸ 일반 ▸ 언어에서 Русский를 선택하면 재시작 없이 바로 바뀝니다. · 러시아어를 지원합니다. Yahoo! KeyKey 2의 모든 설정과 설명은 물론 정보, 새로운 기능, 업데이트, 백업 및 복원, 제거 화면도 번역되었습니다. 언어가 '자동'이고 Mac의 언어가 러시아어이면 Yahoo! KeyKey 2도 저절로 러시아어로 표시됩니다. 倉頡, 速成, 注音, 拼音 모드 이름은 다른 언어와 마찬가지로 중국어로 유지됩니다.",
-      "ru": "Yahoo! KeyKey 2 теперь доступен на русском языке. Выберите «Русский» в разделе «Настройки… ▸ Основные ▸ Язык», и настройки сразу переключатся на русский, без перезапуска. · Русский язык. Переведены все настройки и подсказки Yahoo! KeyKey 2, а также панели «О программе», «Что нового», «Обновления», «Резервное копирование» и «Удаление». Если в поле «Язык» выбрано «Автоматически», а на Mac используется русский язык, Yahoo! KeyKey 2 сам откроется на русском. Названия режимов 倉頡, 速成, 注音 и 拼音 остаются на китайском, как и во всех других языках.",
-      "zh-Hans": "Yahoo! KeyKey 2 现已支持俄语。在“设置… ▸ 通用 ▸ 语言”中选择“Русский”，无需重新启动即可立即切换。 · 新增俄语。Yahoo! KeyKey 2 的所有设置和说明，以及“关于”“新功能”“更新”“备份与恢复”“卸载”面板都已翻译。如果“语言”设为“自动”，而你的 Mac 使用俄语，Yahoo! KeyKey 2 会自动以俄语显示。仓颉、速成、注音、拼音的模式名称和其他语言一样保持中文。",
-      "zh-Hant": "Yahoo! KeyKey 2 現在支援俄文。在「設定… ▸ 一般 ▸ 語言」中選擇「Русский」，不必重新啟動就會立即切換。 · 新增俄文。Yahoo! KeyKey 2 的所有設定與說明，以及「關於」「新功能」「更新」「備份與還原」「解除安裝」面板都已翻譯。如果「語言」設為「自動」，而你的 Mac 使用俄文，Yahoo! KeyKey 2 就會自動以俄文顯示。倉頡、速成、注音、拼音的模式名稱與其他語言一樣維持中文。"
-    },
-    "url": "https://github.com/teddychan/yahoo-keykey-2-macos/releases/tag/v2.18.0"
   }
 ]
