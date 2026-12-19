@@ -1,5 +1,35 @@
 [
   {
+    "version": "2.24.7",
+    "date": "2026-12-19",
+    "notes": {
+      "en": "Maintenance update. · More automated tests and build checks behind the scenes. ClipMenu works the same as before.",
+      "es": "Actualización de mantenimiento. · Más pruebas automáticas y comprobaciones de compilación internas. ClipMenu funciona igual que antes.",
+      "fr": "Mise à jour de maintenance. · Davantage de tests automatisés et de vérifications de compilation en interne. ClipMenu fonctionne comme avant.",
+      "ja": "メンテナンスアップデート。 · 内部の自動テストとビルドチェックを追加しました。ClipMenu の動作は変わりません。",
+      "ko": "유지 관리 업데이트입니다. · 내부 자동 테스트와 빌드 검사를 추가했습니다. ClipMenu는 이전과 똑같이 작동합니다.",
+      "ru": "Обновление для обслуживания. · Добавлены внутренние автоматические тесты и проверки сборки. ClipMenu работает как прежде.",
+      "zh-Hans": "维护更新。 · 增加了内部自动化测试和构建检查。ClipMenu 的使用方式与之前相同。",
+      "zh-Hant": "維護更新。 · 增加了內部自動化測試和建置檢查。ClipMenu 的使用方式與之前相同。"
+    },
+    "url": "https://github.com/teddychan/clipmenu-2-macos/releases/tag/v2.24.7"
+  },
+  {
+    "version": "2.24.6",
+    "date": "2026-12-14",
+    "notes": {
+      "en": "Launch on Login stays on while approval is pending. · Opening ClipMenu Settings no longer cancels your request before you approve it in System Settings. · ClipMenu now uses DragonKit 4.6.0.",
+      "es": "«Abrir al iniciar sesión» sigue activado mientras espera tu aprobación. · Abrir los ajustes de ClipMenu ya no cancela la solicitud antes de que la apruebes en Ajustes del Sistema. · ClipMenu ahora usa DragonKit 4.6.0.",
+      "fr": "L’option « Ouvrir à l’ouverture de session » reste activée en attendant votre accord. · Ouvrir les réglages de ClipMenu n’annule plus la demande avant que vous ne l’approuviez dans Réglages Système. · ClipMenu utilise désormais DragonKit 4.6.0.",
+      "ja": "承認待ちの間も「ログイン時に起動」はオンのままです。 · システム設定で承認する前に ClipMenu の設定を開いても、申請が取り消されなくなりました。 · ClipMenu は DragonKit 4.6.0 を使用するようになりました。",
+      "ko": "승인을 기다리는 동안에도 ‘로그인 시 실행’이 켜진 상태로 유지됩니다. · 시스템 설정에서 승인하기 전에 ClipMenu 설정을 열어도 요청이 취소되지 않습니다. · 이제 ClipMenu는 DragonKit 4.6.0을 사용합니다.",
+      "ru": "Пока вы не подтвердили запрос, опция «Запускать при входе в систему» остаётся включённой. · Теперь можно открыть настройки ClipMenu, не отменяя запрос, который ждёт подтверждения в Системных настройках. · Теперь ClipMenu использует DragonKit 4.6.0.",
+      "zh-Hans": "等待批准时，“登录时启动”会保持开启。 · 在“系统设置”中批准请求之前，打开 ClipMenu 设置不会再取消该请求。 · ClipMenu 现已使用 DragonKit 4.6.0。",
+      "zh-Hant": "等待核准時，「登入時啟動」會保持開啟。 · 在「系統設定」中核准要求前，打開 ClipMenu 設定不會再取消該要求。 · ClipMenu 現已採用 DragonKit 4.6.0。"
+    },
+    "url": "https://github.com/teddychan/clipmenu-2-macos/releases/tag/v2.24.6"
+  },
+  {
     "version": "2.24.5",
     "date": "2026-12-09",
     "notes": {
@@ -88,35 +118,5 @@
       "zh-Hant": "這是一次維護更新。ClipMenu 2 的使用方式與之前相同。 · ClipMenu 2 現在使用 DragonKit 4.4.0，即設定、關於和解除安裝視窗所用的共用工具套件。「關於」面板會顯示新版本，其他一切不變。"
     },
     "url": "https://github.com/teddychan/clipmenu-2-macos/releases/tag/v2.23.0"
-  },
-  {
-    "version": "2.22.5",
-    "date": "2026-11-07",
-    "notes": {
-      "en": "Empty copies no longer leave a blank row at the top of your history. · Some apps put a copy on the clipboard that holds nothing. ClipMenu 2 saved it as an empty item, which showed as a blank row and kept moving back to the top. ClipMenu 2 now skips these copies and removes the empty items already in your history.",
-      "es": "Las copias vacías ya no dejan una fila en blanco al principio del historial. · Algunas apps ponen en el portapapeles una copia que no contiene nada. ClipMenu 2 la guardaba como un elemento vacío, que aparecía como una fila en blanco y volvía una y otra vez al principio. Ahora ClipMenu 2 ignora estas copias y elimina los elementos vacíos que ya están en tu historial.",
-      "fr": "Les copies vides ne laissent plus de ligne vide en haut de l’historique. · Certaines apps placent dans le presse-papiers une copie qui ne contient rien. ClipMenu 2 l’enregistrait comme un élément vide, qui apparaissait comme une ligne vide et revenait sans cesse en haut. ClipMenu 2 ignore désormais ces copies et supprime les éléments vides déjà présents dans votre historique.",
-      "ja": "空のコピーによって、履歴の先頭に空白の行が残ることはなくなりました。 · 一部のアプリは、何も含まないコピーをクリップボードに置くことがあります。ClipMenu 2 はそれを空の項目として保存していたため、空白の行として表示され、何度も先頭に戻っていました。現在はこうしたコピーを無視し、履歴にすでにある空の項目を削除します。",
-      "ko": "빈 복사본 때문에 기록 맨 위에 빈 행이 남지 않습니다. · 일부 앱은 아무것도 담기지 않은 복사본을 클립보드에 올립니다. ClipMenu 2는 이를 빈 항목으로 저장했고, 이 항목은 빈 행으로 표시되며 계속 맨 위로 올라왔습니다. 이제 ClipMenu 2는 이런 복사본을 건너뛰고, 기록에 이미 있는 빈 항목을 삭제합니다.",
-      "ru": "Пустые копии больше не оставляют пустую строку в начале истории. · Некоторые приложения помещают в буфер обмена копию, в которой ничего нет. ClipMenu 2 сохранял её как пустой элемент: он выглядел как пустая строка и снова и снова поднимался наверх. Теперь ClipMenu 2 пропускает такие копии и удаляет пустые элементы, которые уже есть в истории.",
-      "zh-Hans": "空白的复制内容不会再在历史顶部留下空行。 · 有些应用会把不含任何内容的复制放到剪贴板。ClipMenu 2 曾把它存成空白项目，显示为一行空白，并且反复回到顶部。现在 ClipMenu 2 会跳过这类复制，并删除历史中已有的空白项目。",
-      "zh-Hant": "空白的複製內容不會再在歷史頂部留下空行。 · 有些 App 會把不含任何內容的複製放到剪貼板。ClipMenu 2 曾把它存成空白項目，顯示為一行空白，並且反覆回到頂部。現在 ClipMenu 2 會略過這類複製，並刪除歷史中已有的空白項目。"
-    },
-    "url": "https://github.com/teddychan/clipmenu-2-macos/releases/tag/v2.22.5"
-  },
-  {
-    "version": "2.22.4",
-    "date": "2026-11-07",
-    "notes": {
-      "en": "History items copied as rich text or as a link now show their text in the menu. · Some apps copy text only as rich text, and some copy a link with no plain text. ClipMenu 2 saved and pasted these, but the menu showed only their number. The menu now shows their text, or the link's address.",
-      "es": "Los elementos del historial copiados como texto enriquecido o como enlace ahora muestran su texto en el menú. · Algunas apps copian texto solo como texto enriquecido, y otras copian un enlace sin texto sin formato. ClipMenu 2 los guardaba y los pegaba, pero el menú solo mostraba su número. Ahora el menú muestra su texto o la dirección del enlace.",
-      "fr": "Les éléments de l’historique copiés en texte enrichi ou comme lien affichent désormais leur texte dans le menu. · Certaines apps copient du texte uniquement en texte enrichi, et d’autres copient un lien sans texte brut. ClipMenu 2 les enregistrait et les collait, mais le menu n’affichait que leur numéro. Le menu affiche maintenant leur texte, ou l’adresse du lien.",
-      "ja": "リッチテキストやリンクとしてコピーした履歴項目が、メニューにテキストを表示するようになりました。 · 一部のアプリはテキストをリッチテキストとしてのみコピーし、プレーンテキストを含まないリンクをコピーするアプリもあります。ClipMenu 2 はこれらを保存してペーストできていましたが、メニューには番号しか表示されませんでした。現在はテキスト、またはリンクのアドレスを表示します。",
-      "ko": "서식 있는 텍스트나 링크로 복사한 기록 항목이 이제 메뉴에 텍스트를 표시합니다. · 일부 앱은 텍스트를 서식 있는 텍스트로만 복사하고, 일부 앱은 일반 텍스트 없이 링크만 복사합니다. ClipMenu 2는 이 항목을 저장하고 붙여넣을 수 있었지만 메뉴에는 번호만 표시했습니다. 이제 메뉴에 텍스트 또는 링크 주소를 표시합니다.",
-      "ru": "Элементы истории, скопированные как форматированный текст или ссылка, теперь показывают в меню свой текст. · Некоторые приложения копируют текст только в форматированном виде, а некоторые копируют ссылку без простого текста. ClipMenu 2 сохранял и вставлял такие элементы, но в меню показывал только их номер. Теперь меню показывает их текст или адрес ссылки.",
-      "zh-Hans": "以富文本或链接形式复制的历史项目，现在会在菜单中显示文字。 · 有些应用只以富文本形式复制文字，有些应用复制链接时不带纯文本。ClipMenu 2 能保存并粘贴这些内容，但菜单中只显示编号。现在菜单会显示它们的文字或链接地址。",
-      "zh-Hant": "以富文本或連結形式複製的歷史項目，現在會在選單中顯示文字。 · 有些 App 只以富文本形式複製文字，有些 App 複製連結時不帶純文字。ClipMenu 2 能儲存並貼上這些內容，但選單中只顯示編號。現在選單會顯示它們的文字或連結地址。"
-    },
-    "url": "https://github.com/teddychan/clipmenu-2-macos/releases/tag/v2.22.4"
   }
 ]
