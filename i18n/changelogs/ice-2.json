@@ -1,5 +1,20 @@
 [
   {
+    "version": "3.3.0",
+    "date": "2026-12-19",
+    "notes": {
+      "en": "Hide a third-party app’s icon before you open the app, or choose Invisible to hide an item from both bars. Items you open from the Ice Bar stay visible while you use them. · Choose Invisible to hide an item from both the menu bar and the Ice Bar. Use Default for new items to start new items with Show or Hide. · Use Add App… to hide a third-party app’s icons even if the app isn’t running. · Ice 2 pauses hiding while a camera is in use so the camera indicator stays visible. · An item you open from the Ice Bar stays visible as long as its menu, popover or window is open. Click the Ice icon again to close the Ice Bar. · Ice 2 now checks for apps macOS can’t show even if they open after hiding starts. · The input menu now shows the name and icon of your current input method.",
+      "es": "Puedes ocultar el icono de una app de terceros antes de abrirla o elegir Invisible para ocultar un elemento en ambas barras. Los elementos que abres desde la Ice Bar siguen visibles mientras los usas. · Elige Invisible para ocultar un elemento tanto en la barra de menús como en la Ice Bar. En «Opción predeterminada para elementos nuevos», elige Mostrar u Ocultar. · Usa «Añadir app…» para ocultar los iconos de una app de terceros aunque esté cerrada. · Ice 2 deja de ocultar elementos mientras se usa una cámara para que el indicador siga visible. · Si abres un elemento desde la Ice Bar, seguirá visible mientras su menú, panel emergente o ventana siga abierto. Vuelve a hacer clic en el icono de Ice para cerrar la Ice Bar. · Ice 2 ahora busca las apps que macOS no puede mostrar aunque se abran después de que Ice 2 empiece a ocultar elementos. · El menú de teclado muestra el nombre y el icono del método de entrada actual.",
+      "fr": "Masquez l’icône d’une app tierce avant de l’ouvrir ou choisissez Invisible pour masquer un élément dans les deux barres. Les éléments ouverts depuis la Ice Bar restent visibles pendant que vous les utilisez. · Choisissez Invisible pour masquer un élément dans la barre des menus et dans la Ice Bar. Sous « Par défaut pour les nouveaux éléments », choisissez Afficher ou Masquer. · Avec « Ajouter une app… », vous pouvez masquer les icônes d’une app tierce même si elle est fermée. · Ice 2 suspend le masquage pendant l’utilisation d’une caméra pour que son indicateur reste visible. · Un élément ouvert depuis la Ice Bar reste visible tant que son menu, sa fenêtre contextuelle ou sa fenêtre reste ouvert. Cliquez de nouveau sur l’icône d’Ice pour fermer la Ice Bar. · Ice 2 recherche les apps que macOS ne peut pas afficher même si elles s’ouvrent après le début du masquage. · Le menu de saisie affiche le nom et l’icône de la méthode de saisie active.",
+      "ja": "他社製アプリのアイコンを起動前に非表示にできます。「不可視」を選ぶと両方のバーから項目を隠せます。Ice Bar から開いた項目は使用中ずっと表示されます。 · 「不可視」を選ぶと、メニューバーと Ice Bar の両方から項目を隠せます。「新しい項目のデフォルト」では「表示」か「非表示」を選べます。 · 「アプリを追加…」で、起動していない他社製アプリのアイコンも非表示にできます。 · カメラの使用中はインジケータが見えるように、Ice 2 が非表示を一時停止します。 · Ice Bar から開いた項目は、メニューやポップオーバー、ウインドウが開いている間はずっと表示されます。Ice アイコンをもう一度クリックすると Ice Bar が閉じます。 · 項目を非表示にした後に起動したアプリも、macOS が表示できないものがないか確認します。 · 入力メニューに現在の入力方法の名前とアイコンが表示されます。",
+      "ko": "타사 앱을 실행하기 전에 아이콘을 숨길 수 있습니다. ‘보이지 않음’을 선택하면 두 막대 모두에서 항목이 숨겨집니다. Ice Bar에서 연 항목은 사용하는 동안 계속 표시됩니다. · ‘보이지 않음’을 선택하면 메뉴 막대와 Ice Bar 양쪽에서 항목이 숨겨집니다. ‘새 항목 기본값’에서 ‘보기’ 또는 ‘숨기기’를 선택할 수 있습니다. · ‘앱 추가…’를 사용하면 실행 중이 아닌 타사 앱의 아이콘도 숨길 수 있습니다. · 카메라를 사용하는 동안에는 카메라 표시기가 보이도록 Ice 2가 숨기기를 일시 정지합니다. · Ice Bar에서 연 항목은 메뉴, 팝오버 또는 윈도우가 열려 있는 동안 계속 표시됩니다. Ice 아이콘을 다시 클릭하면 Ice Bar가 닫힙니다. · Ice 2가 숨기기를 시작한 후에 실행된 앱도 macOS에서 표시할 수 있는지 확인합니다. · 입력 메뉴에 현재 입력 방식의 이름과 아이콘이 표시됩니다.",
+      "ru": "Можно скрыть значок стороннего приложения ещё до его запуска. Режим «Невидимый» скрывает объект и в строке меню, и в Ice Bar. Объекты, открытые из Ice Bar, остаются видимыми, пока вы ими пользуетесь. · Выберите «Невидимый», чтобы скрыть объект и в строке меню, и в Ice Bar. В разделе «По умолчанию для новых объектов» выберите «Показать» или «Скрыть». · Кнопка «Добавить приложение…» позволяет скрыть значки стороннего приложения, даже если оно не запущено. · Пока камера используется, Ice 2 приостанавливает скрытие объектов, чтобы индикатор камеры оставался видимым. · Объект, открытый из Ice Bar, остаётся видимым, пока открыто его меню, всплывающая панель или окно. Повторное нажатие на значок Ice закрывает Ice Bar. · Ice 2 проверяет, какие приложения macOS не может показать, даже если они запущены после начала скрытия объектов. · Меню ввода показывает название и значок текущего метода ввода.",
+      "zh-Hans": "你可以在第三方 App 启动前隐藏它的图标，也可以选择“不可见”，同时在菜单栏和 Ice Bar 中隐藏项目。从 Ice Bar 打开的项目在使用期间会一直显示。 · 选择“不可见”可同时在菜单栏和 Ice Bar 中隐藏项目。“新项目默认”可设为“显示”或“隐藏”。 · 使用“添加 App…”即可隐藏第三方 App 的图标，即使 App 尚未运行。 · 使用摄像头时，Ice 2 会暂停隐藏，让摄像头指示器保持可见。 · 从 Ice Bar 打开的项目会一直显示，直到其菜单、弹出式面板或窗口关闭。再次点按 Ice 图标即可关闭 Ice Bar。 · 即使 App 在开始隐藏后才启动，Ice 2 也会检查 macOS 能否显示它的图标。 · 输入法菜单会显示当前输入法的名称和图标。",
+      "zh-Hant": "你可以在第三方 App 啟動前隱藏它的圖示，也可以選擇「不可見」，同時在選單列和 Ice Bar 中隱藏項目。從 Ice Bar 打開的項目在使用期間會持續顯示。 · 選擇「不可見」可同時在選單列和 Ice Bar 中隱藏項目。「新項目預設」可設為「顯示」或「隱藏」。 · 使用「加入 App…」即可隱藏第三方 App 的圖示，即使 App 尚未執行。 · 使用相機時，Ice 2 會暫停隱藏，讓相機指示器保持可見。 · 從 Ice Bar 打開的項目會持續顯示，直到其選單、彈出式面板或視窗關閉。再按一下 Ice 圖示即可關閉 Ice Bar。 · 即使 App 在開始隱藏後才啟動，Ice 2 也會檢查 macOS 能否顯示它的圖示。 · 輸入法選單會顯示目前輸入法的名稱和圖示。"
+    },
+    "url": "https://github.com/teddychan/ice-2-macos/releases/tag/v3.3.0"
+  },
+  {
     "version": "3.2.0",
     "date": "2026-12-13",
     "notes": {
@@ -103,20 +118,5 @@
       "zh-Hant": "這是一次維護更新。檢查更新現在使用 App 目前的網址。Ice 2 的其他部分沒有變化。"
     },
     "url": "https://github.com/teddychan/ice-2-macos/releases/tag/v2.17.1"
-  },
-  {
-    "version": "2.17.0",
-    "date": "2026-11-03",
-    "notes": {
-      "en": "A small update for macOS 27 that brings back the icons in Ice 2's menu. · On macOS 27, Ice 2's menu shows its icons again, from Search Menu Bar Items down to Quit Ice 2.",
-      "es": "Una pequeña actualización para macOS 27 que recupera los iconos del menú de Ice 2. · En macOS 27, el menú de Ice 2 vuelve a mostrar sus iconos, desde Buscar elementos de la barra de menús hasta Salir de Ice 2.",
-      "fr": "Une petite mise à jour pour macOS 27 qui rétablit les icônes du menu d'Ice 2. · Sur macOS 27, le menu d'Ice 2 affiche à nouveau ses icônes, de Rechercher des éléments de la barre des menus jusqu'à Quitter Ice 2.",
-      "ja": "macOS 27 で Ice 2 のメニューのアイコンが再び表示されるようになる、小さなアップデートです。 · macOS 27 で、Ice 2 のメニューの「メニューバー項目を検索」から「Ice 2 を終了」までのアイコンが再び表示されるようになりました。",
-      "ko": "macOS 27에서 Ice 2 메뉴의 아이콘이 다시 표시되도록 하는 작은 업데이트입니다. · macOS 27에서 Ice 2 메뉴의 ‘메뉴 막대 항목 검색’부터 ‘Ice 2 종료’까지 아이콘이 다시 표시됩니다.",
-      "ru": "Небольшое обновление для macOS 27, которое возвращает значки в меню Ice 2. · В macOS 27 в меню Ice 2 снова видны значки, от «Поиск элементов строки меню» до «Завершить Ice 2».",
-      "zh-Hans": "针对 macOS 27 的小更新，让 Ice 2 菜单中的图标重新显示。 · 在 macOS 27 上，Ice 2 的菜单再次显示图标，从“搜索菜单栏项目”到“退出 Ice 2”都有。",
-      "zh-Hant": "針對 macOS 27 的小更新，讓 Ice 2 選單中的圖像重新顯示。 · 在 macOS 27 上，Ice 2 的選單再次顯示圖像，從「搜尋選單列項目」到「結束 Ice 2」都有。"
-    },
-    "url": "https://github.com/teddychan/ice-2-macos/releases/tag/v2.17.0"
   }
 ]
