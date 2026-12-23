@@ -1,5 +1,50 @@
 [
   {
+    "version": "2.25.0",
+    "date": "2026-12-22",
+    "notes": {
+      "en": "You can now clear ClipMenu's global shortcuts. · Clear a shortcut by clicking the × inside it, or press Delete while recording it. The key combination is then free for other apps. While the menu bar icon is set to None, the Main Menu shortcut can't be cleared, so you can always open ClipMenu. · A new Restore Defaults button in Settings › Shortcuts brings back ⇧⌘V, ⌃⌘V and ⇧⌘B.",
+      "es": "Ahora puedes borrar los atajos globales de ClipMenu. · Haz clic en la × de un atajo, o pulsa Eliminar mientras lo grabas, para borrarlo y dejar esa combinación de teclas libre para otras apps. Mientras el icono de la barra de menús esté en Ninguno, el atajo del menú principal no se puede borrar, así que siempre podrás abrir ClipMenu. · Un nuevo botón «Restaurar valores predeterminados» en Ajustes › Atajos recupera ⇧⌘V, ⌃⌘V y ⇧⌘B.",
+      "fr": "Vous pouvez désormais effacer les raccourcis globaux de ClipMenu. · Cliquez sur le × d'un raccourci, ou appuyez sur Supprimer pendant son enregistrement, pour l'effacer : la combinaison de touches redevient libre pour les autres apps. Tant que l'icône de la barre des menus est réglée sur Aucun, le raccourci du menu principal ne peut pas être effacé, pour que vous puissiez toujours ouvrir ClipMenu. · Un nouveau bouton « Restaurer les réglages par défaut » dans Réglages › Raccourcis rétablit ⇧⌘V, ⌃⌘V et ⇧⌘B.",
+      "ja": "ClipMenu のグローバルショートカットを消去できるようになりました。 · ショートカット内の × をクリックするか、記録中に Delete キーを押すと、そのショートカットが消去され、そのキーの組み合わせをほかのアプリで使えるようになります。メニューバーアイコンが「なし」の間はメインメニューのショートカットを消去できないため、いつでも ClipMenu を開けます。 · 「設定」›「ショートカット」に「デフォルトに戻す」ボタンを追加しました。⇧⌘V、⌃⌘V、⇧⌘B に戻せます。",
+      "ko": "이제 ClipMenu의 전역 단축키를 지울 수 있습니다. · 단축키 안의 ×를 클릭하거나 기록 중에 Delete 키를 누르면 단축키가 지워지고, 그 키 조합을 다른 앱에서 쓸 수 있습니다. 메뉴 막대 아이콘이 '없음'으로 설정된 동안에는 메인 메뉴 단축키를 지울 수 없으므로 언제든 ClipMenu를 열 수 있습니다. · 설정 › 단축키에 '기본값 복원' 버튼이 새로 생겨 ⇧⌘V, ⌃⌘V, ⇧⌘B를 되돌릴 수 있습니다.",
+      "ru": "Теперь глобальные сочетания клавиш ClipMenu можно удалить. · Нажмите × в сочетании или клавишу Delete во время его записи, чтобы удалить сочетание и освободить эти клавиши для других приложений. Пока значок в строке меню скрыт («Нет»), сочетание главного меню удалить нельзя, поэтому ClipMenu всегда можно открыть. · Новая кнопка «Восстановить по умолчанию» в разделе «Настройки» › «Сочетания клавиш» возвращает ⇧⌘V, ⌃⌘V и ⇧⌘B.",
+      "zh-Hans": "现在可以清除 ClipMenu 的全局快捷键。 · 点按快捷键中的 ×，或在录制时按下 Delete 键，即可清除该快捷键，让其他 App 使用这组按键。菜单栏图标设为“无”时，主菜单快捷键无法清除，因此你始终可以打开 ClipMenu。 · “设置”›“快捷键”中新增“恢复默认设置”按钮，可恢复 ⇧⌘V、⌃⌘V 和 ⇧⌘B。",
+      "zh-Hant": "現在可以清除 ClipMenu 的全域快速鍵。 · 按一下快速鍵裡的 ×，或在錄製時按下 Delete 鍵，就能清除該快速鍵，讓其他 App 使用這組按鍵。選單列圖示設為「無」時，主選單快速鍵無法清除，因此你隨時都能打開 ClipMenu。 · 「設定」›「快速鍵」新增「回復預設值」按鈕，可恢復 ⇧⌘V、⌃⌘V 和 ⇧⌘B。"
+    },
+    "url": "https://github.com/teddychan/clipmenu-2-macos/releases/tag/v2.25.0"
+  },
+  {
+    "version": "2.24.7",
+    "date": "2026-12-19",
+    "notes": {
+      "en": "Maintenance update. · More automated tests and build checks behind the scenes. ClipMenu works the same as before.",
+      "es": "Actualización de mantenimiento. · Más pruebas automáticas y comprobaciones de compilación internas. ClipMenu funciona igual que antes.",
+      "fr": "Mise à jour de maintenance. · Davantage de tests automatisés et de vérifications de compilation en interne. ClipMenu fonctionne comme avant.",
+      "ja": "メンテナンスアップデート。 · 内部の自動テストとビルドチェックを追加しました。ClipMenu の動作は変わりません。",
+      "ko": "유지 관리 업데이트입니다. · 내부 자동 테스트와 빌드 검사를 추가했습니다. ClipMenu는 이전과 똑같이 작동합니다.",
+      "ru": "Обновление для обслуживания. · Добавлены внутренние автоматические тесты и проверки сборки. ClipMenu работает как прежде.",
+      "zh-Hans": "维护更新。 · 增加了内部自动化测试和构建检查。ClipMenu 的使用方式与之前相同。",
+      "zh-Hant": "維護更新。 · 增加了內部自動化測試和建置檢查。ClipMenu 的使用方式與之前相同。"
+    },
+    "url": "https://github.com/teddychan/clipmenu-2-macos/releases/tag/v2.24.7"
+  },
+  {
+    "version": "2.24.6",
+    "date": "2026-12-14",
+    "notes": {
+      "en": "Launch on Login stays on while approval is pending. · Opening ClipMenu Settings no longer cancels your request before you approve it in System Settings. · ClipMenu now uses DragonKit 4.6.0.",
+      "es": "«Abrir al iniciar sesión» sigue activado mientras espera tu aprobación. · Abrir los ajustes de ClipMenu ya no cancela la solicitud antes de que la apruebes en Ajustes del Sistema. · ClipMenu ahora usa DragonKit 4.6.0.",
+      "fr": "L’option « Ouvrir à l’ouverture de session » reste activée en attendant votre accord. · Ouvrir les réglages de ClipMenu n’annule plus la demande avant que vous ne l’approuviez dans Réglages Système. · ClipMenu utilise désormais DragonKit 4.6.0.",
+      "ja": "承認待ちの間も「ログイン時に起動」はオンのままです。 · システム設定で承認する前に ClipMenu の設定を開いても、申請が取り消されなくなりました。 · ClipMenu は DragonKit 4.6.0 を使用するようになりました。",
+      "ko": "승인을 기다리는 동안에도 ‘로그인 시 실행’이 켜진 상태로 유지됩니다. · 시스템 설정에서 승인하기 전에 ClipMenu 설정을 열어도 요청이 취소되지 않습니다. · 이제 ClipMenu는 DragonKit 4.6.0을 사용합니다.",
+      "ru": "Пока вы не подтвердили запрос, опция «Запускать при входе в систему» остаётся включённой. · Теперь можно открыть настройки ClipMenu, не отменяя запрос, который ждёт подтверждения в Системных настройках. · Теперь ClipMenu использует DragonKit 4.6.0.",
+      "zh-Hans": "等待批准时，“登录时启动”会保持开启。 · 在“系统设置”中批准请求之前，打开 ClipMenu 设置不会再取消该请求。 · ClipMenu 现已使用 DragonKit 4.6.0。",
+      "zh-Hant": "等待核准時，「登入時啟動」會保持開啟。 · 在「系統設定」中核准要求前，打開 ClipMenu 設定不會再取消該要求。 · ClipMenu 現已採用 DragonKit 4.6.0。"
+    },
+    "url": "https://github.com/teddychan/clipmenu-2-macos/releases/tag/v2.24.6"
+  },
+  {
     "version": "2.24.5",
     "date": "2026-12-09",
     "notes": {
@@ -73,50 +118,5 @@
       "zh-Hant": "備份現在會儲存你的設定和自訂動作。 · 還原備份時會還原當時的設定，包括語言、快捷鍵和自訂動作。變更設定後也會建立新備份。"
     },
     "url": "https://github.com/teddychan/clipmenu-2-macos/releases/tag/v2.23.1"
-  },
-  {
-    "version": "2.23.0",
-    "date": "2026-11-07",
-    "notes": {
-      "en": "A maintenance release. ClipMenu 2 works the same as before. · ClipMenu 2 now uses DragonKit 4.4.0, the shared toolkit behind its Settings, About and Uninstall windows. The About pane shows the new version, and nothing else changes.",
-      "es": "Una versión de mantenimiento. ClipMenu 2 funciona igual que antes. · ClipMenu 2 ahora usa DragonKit 4.4.0, el conjunto de herramientas compartido detrás de sus ventanas de Ajustes, Acerca de y Desinstalar. El panel Acerca de muestra la nueva versión y no cambia nada más.",
-      "fr": "Une version de maintenance. ClipMenu 2 fonctionne comme avant. · ClipMenu 2 utilise désormais DragonKit 4.4.0, la boîte à outils partagée derrière ses fenêtres Réglages, À propos et Désinstaller. Le panneau À propos affiche la nouvelle version, et rien d’autre ne change.",
-      "ja": "メンテナンスリリースです。ClipMenu 2 の動作はこれまでと変わりません。 · ClipMenu 2 は DragonKit 4.4.0 を使うようになりました。DragonKit は設定、情報、アンインストールの各ウインドウを支える共通ツールキットです。情報パネルに新しいバージョンが表示されるほかは、何も変わりません。",
-      "ko": "유지 보수 릴리스입니다. ClipMenu 2는 이전과 똑같이 작동합니다. · ClipMenu 2가 이제 DragonKit 4.4.0을 사용합니다. DragonKit은 설정, 정보, 제거 창을 이루는 공용 도구 모음입니다. 정보 패널에 새 버전이 표시되는 것 외에는 달라지는 것이 없습니다.",
-      "ru": "Обслуживающий выпуск. ClipMenu 2 работает так же, как раньше. · ClipMenu 2 теперь использует DragonKit 4.4.0, общий набор инструментов, на котором построены окна настроек, «О программе» и удаления. В разделе «О программе» отображается новая версия, больше ничего не меняется.",
-      "zh-Hans": "这是一次维护更新。ClipMenu 2 的使用方式与之前相同。 · ClipMenu 2 现在使用 DragonKit 4.4.0，即设置、关于和卸载窗口所用的共享工具包。“关于”面板会显示新版本，其他一切不变。",
-      "zh-Hant": "這是一次維護更新。ClipMenu 2 的使用方式與之前相同。 · ClipMenu 2 現在使用 DragonKit 4.4.0，即設定、關於和解除安裝視窗所用的共用工具套件。「關於」面板會顯示新版本，其他一切不變。"
-    },
-    "url": "https://github.com/teddychan/clipmenu-2-macos/releases/tag/v2.23.0"
-  },
-  {
-    "version": "2.22.5",
-    "date": "2026-11-07",
-    "notes": {
-      "en": "Empty copies no longer leave a blank row at the top of your history. · Some apps put a copy on the clipboard that holds nothing. ClipMenu 2 saved it as an empty item, which showed as a blank row and kept moving back to the top. ClipMenu 2 now skips these copies and removes the empty items already in your history.",
-      "es": "Las copias vacías ya no dejan una fila en blanco al principio del historial. · Algunas apps ponen en el portapapeles una copia que no contiene nada. ClipMenu 2 la guardaba como un elemento vacío, que aparecía como una fila en blanco y volvía una y otra vez al principio. Ahora ClipMenu 2 ignora estas copias y elimina los elementos vacíos que ya están en tu historial.",
-      "fr": "Les copies vides ne laissent plus de ligne vide en haut de l’historique. · Certaines apps placent dans le presse-papiers une copie qui ne contient rien. ClipMenu 2 l’enregistrait comme un élément vide, qui apparaissait comme une ligne vide et revenait sans cesse en haut. ClipMenu 2 ignore désormais ces copies et supprime les éléments vides déjà présents dans votre historique.",
-      "ja": "空のコピーによって、履歴の先頭に空白の行が残ることはなくなりました。 · 一部のアプリは、何も含まないコピーをクリップボードに置くことがあります。ClipMenu 2 はそれを空の項目として保存していたため、空白の行として表示され、何度も先頭に戻っていました。現在はこうしたコピーを無視し、履歴にすでにある空の項目を削除します。",
-      "ko": "빈 복사본 때문에 기록 맨 위에 빈 행이 남지 않습니다. · 일부 앱은 아무것도 담기지 않은 복사본을 클립보드에 올립니다. ClipMenu 2는 이를 빈 항목으로 저장했고, 이 항목은 빈 행으로 표시되며 계속 맨 위로 올라왔습니다. 이제 ClipMenu 2는 이런 복사본을 건너뛰고, 기록에 이미 있는 빈 항목을 삭제합니다.",
-      "ru": "Пустые копии больше не оставляют пустую строку в начале истории. · Некоторые приложения помещают в буфер обмена копию, в которой ничего нет. ClipMenu 2 сохранял её как пустой элемент: он выглядел как пустая строка и снова и снова поднимался наверх. Теперь ClipMenu 2 пропускает такие копии и удаляет пустые элементы, которые уже есть в истории.",
-      "zh-Hans": "空白的复制内容不会再在历史顶部留下空行。 · 有些应用会把不含任何内容的复制放到剪贴板。ClipMenu 2 曾把它存成空白项目，显示为一行空白，并且反复回到顶部。现在 ClipMenu 2 会跳过这类复制，并删除历史中已有的空白项目。",
-      "zh-Hant": "空白的複製內容不會再在歷史頂部留下空行。 · 有些 App 會把不含任何內容的複製放到剪貼板。ClipMenu 2 曾把它存成空白項目，顯示為一行空白，並且反覆回到頂部。現在 ClipMenu 2 會略過這類複製，並刪除歷史中已有的空白項目。"
-    },
-    "url": "https://github.com/teddychan/clipmenu-2-macos/releases/tag/v2.22.5"
-  },
-  {
-    "version": "2.22.4",
-    "date": "2026-11-07",
-    "notes": {
-      "en": "History items copied as rich text or as a link now show their text in the menu. · Some apps copy text only as rich text, and some copy a link with no plain text. ClipMenu 2 saved and pasted these, but the menu showed only their number. The menu now shows their text, or the link's address.",
-      "es": "Los elementos del historial copiados como texto enriquecido o como enlace ahora muestran su texto en el menú. · Algunas apps copian texto solo como texto enriquecido, y otras copian un enlace sin texto sin formato. ClipMenu 2 los guardaba y los pegaba, pero el menú solo mostraba su número. Ahora el menú muestra su texto o la dirección del enlace.",
-      "fr": "Les éléments de l’historique copiés en texte enrichi ou comme lien affichent désormais leur texte dans le menu. · Certaines apps copient du texte uniquement en texte enrichi, et d’autres copient un lien sans texte brut. ClipMenu 2 les enregistrait et les collait, mais le menu n’affichait que leur numéro. Le menu affiche maintenant leur texte, ou l’adresse du lien.",
-      "ja": "リッチテキストやリンクとしてコピーした履歴項目が、メニューにテキストを表示するようになりました。 · 一部のアプリはテキストをリッチテキストとしてのみコピーし、プレーンテキストを含まないリンクをコピーするアプリもあります。ClipMenu 2 はこれらを保存してペーストできていましたが、メニューには番号しか表示されませんでした。現在はテキスト、またはリンクのアドレスを表示します。",
-      "ko": "서식 있는 텍스트나 링크로 복사한 기록 항목이 이제 메뉴에 텍스트를 표시합니다. · 일부 앱은 텍스트를 서식 있는 텍스트로만 복사하고, 일부 앱은 일반 텍스트 없이 링크만 복사합니다. ClipMenu 2는 이 항목을 저장하고 붙여넣을 수 있었지만 메뉴에는 번호만 표시했습니다. 이제 메뉴에 텍스트 또는 링크 주소를 표시합니다.",
-      "ru": "Элементы истории, скопированные как форматированный текст или ссылка, теперь показывают в меню свой текст. · Некоторые приложения копируют текст только в форматированном виде, а некоторые копируют ссылку без простого текста. ClipMenu 2 сохранял и вставлял такие элементы, но в меню показывал только их номер. Теперь меню показывает их текст или адрес ссылки.",
-      "zh-Hans": "以富文本或链接形式复制的历史项目，现在会在菜单中显示文字。 · 有些应用只以富文本形式复制文字，有些应用复制链接时不带纯文本。ClipMenu 2 能保存并粘贴这些内容，但菜单中只显示编号。现在菜单会显示它们的文字或链接地址。",
-      "zh-Hant": "以富文本或連結形式複製的歷史項目，現在會在選單中顯示文字。 · 有些 App 只以富文本形式複製文字，有些 App 複製連結時不帶純文字。ClipMenu 2 能儲存並貼上這些內容，但選單中只顯示編號。現在選單會顯示它們的文字或連結地址。"
-    },
-    "url": "https://github.com/teddychan/clipmenu-2-macos/releases/tag/v2.22.4"
   }
 ]
