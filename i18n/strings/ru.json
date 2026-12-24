@@ -261,7 +261,7 @@
     "feat3_h": "Между дисплеями",
     "feat3_p": "Перенесите окно на следующий или предыдущий дисплей, и оно окажется по центру или займёт весь экран, если не помещается.",
     "support_body": "Вопросы, сообщения об ошибках и предложения приветствуются: создайте обращение на GitHub, и я посмотрю.",
-    "credit_body": "Spectacle 2 — независимая версия с открытым кодом, воссозданная на основе <strong><a href=\"https://github.com/eczarny/spectacle\">Spectacle</a></strong>, менеджера окон, который изначально создал <strong>Eric Czarny</strong>. Эту новую реализацию активно поддерживает <strong>Teddy Chan</strong>: она написана с нуля на Swift с современными API macOS. Выпущена под <a href=\"https://github.com/teddychan/spectacle-2/blob/main/LICENSE.md\">лицензией MIT</a>.",
+    "credit_body": "Spectacle 2 — независимая версия с открытым кодом, воссозданная на основе <strong><a href=\"https://github.com/eczarny/spectacle\">Spectacle</a></strong>, менеджера окон, который изначально создал <strong>Eric Czarny</strong>. Эту новую реализацию активно поддерживает <strong>Teddy Chan</strong>: она написана с нуля на Swift с современными API macOS. Выпущена под <a href=\"https://github.com/teddychan/spectacle-2-macos/blob/main/LICENSE\">лицензией MIT</a>.",
     "faq": [
       {
         "q": "Что делает Spectacle 2?",

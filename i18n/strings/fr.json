@@ -252,7 +252,7 @@
     "feat3_h": "D’un écran à l’autre",
     "feat3_p": "Envoyez la fenêtre sur l’écran suivant ou précédent : elle arrive centrée — ou remplit l’écran si elle ne rentre pas.",
     "support_body": "Questions, rapports de bugs et demandes de fonctionnalités sont les bienvenus — ouvrez un ticket sur GitHub et j'y jetterai un œil.",
-    "credit_body": "Spectacle 2 est une reconstruction indépendante et open source de <strong><a href=\"https://github.com/eczarny/spectacle\">Spectacle</a></strong>, le gestionnaire de fenêtres créé à l’origine par <strong>Eric Czarny</strong>. Cette réimplémentation, activement maintenue par <strong>Teddy Chan</strong>, le réécrit de zéro en Swift avec des API macOS modernes. Publié sous la <a href=\"https://github.com/teddychan/spectacle-2/blob/main/LICENSE.md\">Licence MIT</a>.",
+    "credit_body": "Spectacle 2 est une reconstruction indépendante et open source de <strong><a href=\"https://github.com/eczarny/spectacle\">Spectacle</a></strong>, le gestionnaire de fenêtres créé à l’origine par <strong>Eric Czarny</strong>. Cette réimplémentation, activement maintenue par <strong>Teddy Chan</strong>, le réécrit de zéro en Swift avec des API macOS modernes. Publié sous la <a href=\"https://github.com/teddychan/spectacle-2-macos/blob/main/LICENSE\">Licence MIT</a>.",
     "faq": [
       {
         "q": "Que fait Spectacle 2 ?",

@@ -65,8 +65,8 @@ def test_unmarketed_notices_page_exists_without_an_app_page():
 def test_footer_license_link_matches_app_json():
     """Every locale's footer "License" href is the app's own license_url.
 
-    The href was hardcoded as {{ APP_REPO }}/blob/main/LICENSE, which 404s for spectacle-2 —
-    its file is LICENSE.md — on every one of its pages. license_url already held the right
+    The href was hardcoded as {{ APP_REPO }}/blob/main/LICENSE, which 404ed for spectacle-2 —
+    its file was LICENSE.md then — on every one of its pages. license_url already held the right
     value for every app, because render_jsonld() has always used it for softwareLicense; the
     footer just wasn't reading it. Assert against the JSON rather than a literal so the next
     app whose licence is named anything else fails here instead of shipping a dead link.

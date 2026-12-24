@@ -252,7 +252,7 @@
     "feat3_h": "跨顯示器",
     "feat3_p": "把視窗丟到下一個或上一個顯示器，它會置中落下——放不下時則鋪滿螢幕。",
     "support_body": "問題、錯誤回報和功能建議歡迎提出 — 在 GitHub 開立 issue，我會查看。",
-    "credit_body": "Spectacle 2 是 <strong><a href=\"https://github.com/eczarny/spectacle\">Spectacle</a></strong>（最初由 Eric Czarny 打造的視窗管理器）的獨立開源重製版。由 <strong>Teddy Chan</strong> 積極維護，使用現代 macOS API 以 Swift 從零重寫。以 <a href=\"https://github.com/teddychan/spectacle-2/blob/main/LICENSE.md\">MIT 授權</a>發布。",
+    "credit_body": "Spectacle 2 是 <strong><a href=\"https://github.com/eczarny/spectacle\">Spectacle</a></strong>（最初由 Eric Czarny 打造的視窗管理器）的獨立開源重製版。由 <strong>Teddy Chan</strong> 積極維護，使用現代 macOS API 以 Swift 從零重寫。以 <a href=\"https://github.com/teddychan/spectacle-2-macos/blob/main/LICENSE\">MIT 授權</a>發布。",
     "faq": [
       {
         "q": "Spectacle 2 能做什麼？",

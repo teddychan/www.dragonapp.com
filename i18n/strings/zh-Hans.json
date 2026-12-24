@@ -261,7 +261,7 @@
     "feat3_h": "跨显示器",
     "feat3_p": "把窗口甩到下一个或上一个显示器，它会居中落下——放不下时则铺满屏幕。",
     "support_body": "欢迎提问、报告缺陷和功能建议——在 GitHub 上提交问题，我会认真查看。",
-    "credit_body": "Spectacle 2 是 <strong><a href=\"https://github.com/eczarny/spectacle\">Spectacle</a></strong>（最初由 Eric Czarny 打造的窗口管理器）的独立开源重制版。由 <strong>Teddy Chan</strong> 积极维护，使用现代 macOS API 以 Swift 从零重写。以 <a href=\"https://github.com/teddychan/spectacle-2/blob/main/LICENSE.md\">MIT 许可证</a>发布。",
+    "credit_body": "Spectacle 2 是 <strong><a href=\"https://github.com/eczarny/spectacle\">Spectacle</a></strong>（最初由 Eric Czarny 打造的窗口管理器）的独立开源重制版。由 <strong>Teddy Chan</strong> 积极维护，使用现代 macOS API 以 Swift 从零重写。以 <a href=\"https://github.com/teddychan/spectacle-2-macos/blob/main/LICENSE\">MIT 许可证</a>发布。",
     "faq": [
       {
         "q": "Spectacle 2 能做什么？",

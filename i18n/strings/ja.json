@@ -261,7 +261,7 @@
     "feat3_h": "ディスプレイ間で移動",
     "feat3_p": "次または前のディスプレイへウインドウを送ると中央に配置 — 収まらない場合は画面いっぱいに。",
     "support_body": "ご質問、バグ報告、機能のご要望は歓迎です — GitHubでイシューを開いていただければ確認します。",
-    "credit_body": "Spectacle 2 は <strong><a href=\"https://github.com/eczarny/spectacle\">Spectacle</a></strong>（Eric Czarny が作ったウインドウマネージャ）の独立したオープンソース再構築版です。<strong>Teddy Chan</strong> が積極的にメンテナンスし、最新の macOS API を用いて Swift でゼロから書き直しています。<a href=\"https://github.com/teddychan/spectacle-2/blob/main/LICENSE.md\">MIT ライセンス</a>で公開。",
+    "credit_body": "Spectacle 2 は <strong><a href=\"https://github.com/eczarny/spectacle\">Spectacle</a></strong>（Eric Czarny が作ったウインドウマネージャ）の独立したオープンソース再構築版です。<strong>Teddy Chan</strong> が積極的にメンテナンスし、最新の macOS API を用いて Swift でゼロから書き直しています。<a href=\"https://github.com/teddychan/spectacle-2-macos/blob/main/LICENSE\">MIT ライセンス</a>で公開。",
     "faq": [
       {
         "q": "Spectacle 2 は何ができますか？",

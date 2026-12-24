@@ -261,7 +261,7 @@
     "feat3_h": "디스플레이 간 이동",
     "feat3_p": "다음 또는 이전 디스플레이로 창을 보내면 가운데에 놓이고, 맞지 않으면 화면을 가득 채웁니다.",
     "support_body": "질문, 버그 신고, 기능 요청은 언제나 환영합니다 — GitHub에서 이슈를 열면 검토하겠습니다.",
-    "credit_body": "Spectacle 2는 <strong><a href=\"https://github.com/eczarny/spectacle\">Spectacle</a></strong>(원래 Eric Czarny가 만든 창 관리자)의 독립적인 오픈 소스 재구축입니다. <strong>Teddy Chan</strong>이 활발히 유지 관리하며 최신 macOS API로 Swift에서 처음부터 다시 작성했습니다. <a href=\"https://github.com/teddychan/spectacle-2/blob/main/LICENSE.md\">MIT 라이선스</a>로 배포됩니다.",
+    "credit_body": "Spectacle 2는 <strong><a href=\"https://github.com/eczarny/spectacle\">Spectacle</a></strong>(원래 Eric Czarny가 만든 창 관리자)의 독립적인 오픈 소스 재구축입니다. <strong>Teddy Chan</strong>이 활발히 유지 관리하며 최신 macOS API로 Swift에서 처음부터 다시 작성했습니다. <a href=\"https://github.com/teddychan/spectacle-2-macos/blob/main/LICENSE\">MIT 라이선스</a>로 배포됩니다.",
     "faq": [
       {
         "q": "Spectacle 2는 무엇을 하나요?",
