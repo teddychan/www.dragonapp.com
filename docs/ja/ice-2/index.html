@@ -21,7 +21,7 @@
   </script>
   <script src="/shared/consent.js?v=0058cbb5" defer></script>
   <title>Ice 2 — Mac向けメニューバーマネージャー、macOS 27向けに再構築</title>
-  <meta name="description" content="Ice 2は、Mac向けの無料・オープンソースのメニューバーマネージャーです。不要なメニューバーのアイコンを隠し、Ice Barからワンクリックで開けます。macOS 27向けに再構築されました。">
+  <meta name="description" content="Ice 2は、Mac向けの無料・オープンソースのメニューバーマネージャーです。不要なアイコンを隠し、メニューバーの順番を決め、プロファイルとして保存できます。macOS 27.3.1以降向け。">
   <link rel="canonical" href="https://www.dragonapp.com/ja/ice-2/">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="/dragon.svg">
@@ -39,12 +39,12 @@
   <meta property="og:locale" content="ja_JP">
   <meta property="og:url" content="https://www.dragonapp.com/ja/ice-2/">
   <meta property="og:title" content="Ice 2 — Mac向けメニューバーマネージャー、macOS 27向けに再構築">
-  <meta property="og:description" content="Ice 2は、Mac向けの無料・オープンソースのメニューバーマネージャーです。不要なメニューバーのアイコンを隠し、Ice Barからワンクリックで開けます。macOS 27向けに再構築されました。">
+  <meta property="og:description" content="Ice 2は、Mac向けの無料・オープンソースのメニューバーマネージャーです。不要なアイコンを隠し、メニューバーの順番を決め、プロファイルとして保存できます。macOS 27.3.1以降向け。">
   <meta property="og:image" content="https://www.dragonapp.com/icon-512.png">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ice 2 — Mac向けメニューバーマネージャー、macOS 27向けに再構築">
-  <meta name="twitter:description" content="Ice 2は、Mac向けの無料・オープンソースのメニューバーマネージャーです。不要なメニューバーのアイコンを隠し、Ice Barからワンクリックで開けます。macOS 27向けに再構築されました。">
+  <meta name="twitter:description" content="Ice 2は、Mac向けの無料・オープンソースのメニューバーマネージャーです。不要なアイコンを隠し、メニューバーの順番を決め、プロファイルとして保存できます。macOS 27.3.1以降向け。">
   <meta name="twitter:image" content="https://www.dragonapp.com/icon-512.png">
 
   <link rel="stylesheet" href="/shared/dragon.css?v=bddd12ec">
@@ -57,11 +57,11 @@
     {
       "@type": "SoftwareApplication",
       "name": "Ice 2",
-      "description": "Ice 2は、Mac向けの無料・オープンソースのメニューバーマネージャーです。不要なメニューバーのアイコンを隠し、Ice Barからワンクリックで開けます。macOS 27向けに再構築されました。",
+      "description": "Ice 2は、Mac向けの無料・オープンソースのメニューバーマネージャーです。不要なアイコンを隠し、メニューバーの順番を決め、プロファイルとして保存できます。macOS 27.3.1以降向け。",
       "url": "https://www.dragonapp.com/ja/ice-2/",
       "image": "https://www.dragonapp.com/icon-512.png",
       "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "macOS 27",
+      "operatingSystem": "macOS 27.3.1",
       "inLanguage": "ja",
       "downloadUrl": "https://github.com/teddychan/ice-2-macos/releases/latest",
       "softwareLicense": "https://github.com/teddychan/ice-2-macos/blob/main/LICENSE",
@@ -102,7 +102,7 @@
           "name": "Ice 2は何をするアプリですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ice 2は不要なメニューバーのアイコンを隠してメニューバーをすっきりさせます。非表示のアイコンはIce Barで待機します。Iceアイコンをクリックし、アイコンをクリックするとそのメニューが開きます。"
+            "text": "Ice 2は不要なメニューバーのアイコンを隠してメニューバーをすっきりさせます。非表示のアイコンはIce Barで待機します。Iceアイコンをクリックし、アイコンをクリックするとそのメニューが開きます。メニューバーの順番を決めたり、設定を名前付きのプロファイルに保存して手動で切り替えたりすることもできます。「天気」、Spotlight、入力メニューなど、非表示にできない項目もあります。"
           }
         },
         {
@@ -118,7 +118,7 @@
           "name": "Ice 2の動作に必要なものは？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ice 2 3.0には、macOS 27以降が動作するAppleシリコン搭載のMacが必要です。macOS 26では、GitHubのリリースページからIce 2 2.17.1を引き続き入手できます。"
+            "text": "Ice 2 3.4.0には、macOS 27.3.1以降が動作するAppleシリコン搭載のMacが必要です。それより古いmacOS 27ではIce 2 3.3.2を、macOS 26ではIce 2 2.17.1をお使いください。どちらもGitHubのリリースページから引き続き入手できます。Ice 2にはアクセス権も1つ必要です。macOSでは現在「システムとアプリの保護の上書き」という名前です。さらに2つのフォルダを任意で、それぞれ一度だけ選びます。1つ目はアプリを非表示にするため、2つ目はメニューバーの順番を変えるためのものです。"
           }
         },
         {
@@ -134,7 +134,7 @@
           "name": "Ice 2の設定をバックアップまたは同期できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。Settings ▸ Backup & Restore でバックアップフォルダを選び、Back Up Now をクリックします。Ice 2 はすべての設定（ログイン時に起動、言語、メニューバーにIceアイコンを表示するかどうか、どのアイコンを表示・非表示にするか、その並び順）を保存します。どのバックアップもワンクリックで復元できます。バックアップフォルダを Dropbox、iCloud Drive、Google Drive に指定すれば、複数の Mac 間で設定を同期したり、新しい Mac をセットアップしたりできます。"
+            "text": "はい。Settings ▸ Backup & Restore でバックアップフォルダを選び、Back Up Now をクリックします。Ice 2 はすべての設定（ログイン時に起動、言語、メニューバーにIceアイコンを表示するかどうか、どのアイコンを表示・非表示・不可視にするか、その並び順、プロファイル）を保存します。どのバックアップもワンクリックで復元できます。バックアップフォルダを Dropbox、iCloud Drive、Google Drive に指定すれば、複数の Mac 間で設定を同期したり、新しい Mac をセットアップしたりできます。2つのフォルダを開く許可はバックアップに含まれないため、Mac ごとに選び直します。"
           }
         }
       ]
@@ -200,7 +200,7 @@
       </div>
       <p><span class="eyebrow">macOS向けメニューバーマネージャー</span></p>
       <h1>メニューバーを整理 — モダンなmacOSで復活</h1>
-      <p class="sub">Ice 2は不要なメニューバーのアイコンを隠します。各アイコンは表示か非表示のどちらかで、非表示のものはIceアイコンの下のIce Barで待機します。忠実なオープンソースの再構築版、macOS 27向けに作られました。</p>
+      <p class="sub">Ice 2は不要なメニューバーのアイコンを隠します。各アイコンは表示か非表示のどちらかで、非表示のものはIceアイコンの下のIce Barで待機します。メニューバーの順番を決めたり、設定をプロファイルとして保存したりすることもできます。忠実なオープンソースの再構築版、macOS 27向けに作られました。</p>
       <div class="cta-row">
         <a class="btn btn-github" href="https://github.com/teddychan/ice-2-macos/releases/latest">
           <svg viewBox="0 0 24 24"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C18.5 4.3 19.5 4.6 19.5 4.6c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.6 18.4.5 12 .5z"/></svg>
@@ -208,7 +208,7 @@
         </a>
         <a class="btn btn-primary" href="#download">入手方法</a>
       </div>
-      <p class="req">macOS 27（macOS 26は2.17.1） · 8言語 · 3つの配布チャンネル</p>
+      <p class="req">macOS 27.3.1以降（それより古い27は3.3.2、26は2.17.1） · 8言語 · 3つの配布チャンネル</p>
     </div>
   </header>
 
@@ -238,7 +238,7 @@
         <div class="feature">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
           <h3>アイコンごとに表示・非表示</h3>
-          <p>設定でメニューバーのアイコンごとに「表示」か「非表示」を選びます。macOS 27では、この選択がそのアプリのすべてのアイコンに適用されます。</p>
+          <p>設定でアプリやmacOSの項目ごとに「表示」か「非表示」を選びます。Ice 2はmacOSのスイッチを使うため、消えるのは選んだアイコンだけです。アプリを非表示にするには、フォルダを一度だけ選びます。「天気」、Spotlight、入力メニューなど、非表示にできない項目もあります。</p>
         </div>
         <div class="feature">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="6" rx="2"/><rect x="2" y="14" width="20" height="6" rx="2"/></svg></div>
@@ -247,8 +247,8 @@
         </div>
         <div class="feature">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5c-7 0-10 7-10 7s3 7 10 7 10-7 10-7-3-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
-          <h3>ひとつの並び順</h3>
-          <p>Ice Barでも設定でも、アイコンをドラッグして並べ替えられます。どちらも同じ順序を保ちます。</p>
+          <h3>順番とプロファイル</h3>
+          <p>設定でアイコンをドラッグするか、メニューバーでCommandキーを押しながらドラッグします。2つ目のフォルダを選ぶと、メニューバーもその順番になります。設定と順番は名前を付けてプロファイルに保存でき、設定またはIceアイコンから自分で切り替えます。</p>
         </div>
       </div>
     </div>
@@ -309,7 +309,7 @@
   <!-- PROMISE -->
   <div class="container">
     <div class="promise">
-      <span class="promise-chip">macOS 27（macOS 26は2.17.1）</span>
+      <span class="promise-chip">macOS 27.3.1以降（それより古い27は3.3.2、26は2.17.1）</span>
       <span class="promise-chip">8言語</span>
       <span class="promise-chip">3つの配布チャンネル</span>
       <span class="promise-chip">無料・オープンソース</span>

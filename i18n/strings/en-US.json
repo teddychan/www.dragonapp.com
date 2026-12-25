@@ -128,9 +128,9 @@
     "ice_faq1_q": "How do I install Ice 2?",
     "ice_faq1_a": "Download from the <a href=\"https://github.com/teddychan/ice-2/releases/latest\">latest release</a> and drag it to Applications, or run <code>brew install --cask teddychan/tap/ice-2</code>.",
     "ice_faq2_q": "How do I hide and reveal menu bar items?",
-    "ice_faq2_a": "Choose Show or Hide for each item in Settings ▸ General. Hidden items wait in the Ice Bar: click the Ice 2 icon to open it, then click an item to open its menu.",
+    "ice_faq2_a": "In Settings ▸ General, drag an icon to Hidden or Shown, or click it and choose Hide or Show. To hide apps, click Allow… there and choose the folder Ice 2 opens. You do this once. Hidden items wait in the Ice Bar: click the Ice 2 icon to open it, then click an item to open its menu. Some items can't be hidden, including Weather, Spotlight and the Input Menu.",
     "ice_faq3_q": "What do I need to run Ice 2?",
-    "ice_faq3_a": "Ice 2 3.0 needs a Mac with Apple silicon running macOS 27 or later. On macOS 26, use <a href=\"https://github.com/teddychan/ice-2-macos/releases/tag/v2.17.1\">Ice 2 2.17.1</a>.",
+    "ice_faq3_a": "Ice 2 3.4.0 needs a Mac with Apple silicon running macOS 27.3.1 or later. On an older macOS 27, use <a href=\"https://github.com/teddychan/ice-2-macos/releases/tag/v3.3.2\">Ice 2 3.3.2</a>. On macOS 26, use <a href=\"https://github.com/teddychan/ice-2-macos/releases/tag/v2.17.1\">Ice 2 2.17.1</a>. Ice 2 also needs one permission, which macOS now calls System &amp; App Protection Override. Two folders are optional, and you choose each one once: the first lets Ice 2 hide apps, the second lets it change the order of the menu bar.",
     "ice_faq4_q": "How do I uninstall Ice 2?",
     "ice_faq4_a": "Run <code>brew uninstall --cask ice-2</code>, or quit Ice 2 and drag it from Applications to the Trash.",
     "ice_link_home": "Ice 2 home",
@@ -180,23 +180,23 @@
   },
   "ice-2": {
     "title": "Ice 2 — Menu Bar Manager for Mac, rebuilt for macOS 27",
-    "description": "Ice 2 is a free, open-source menu bar manager for Mac. Hide the menu bar items you don't need and open them from the Ice Bar with one click. Rebuilt for macOS 27.",
+    "description": "Ice 2 is a free, open-source menu bar manager for Mac. Hide the items you don't need, set the order of the menu bar, and save profiles. For macOS 27.3.1 or later.",
     "eyebrow": "The menu bar manager for macOS",
     "h1": "Tame your menu bar — back on modern macOS",
-    "sub": "Ice 2 hides the menu bar items you don't need. Each item is shown or hidden, and the hidden ones wait in the Ice Bar under the Ice icon. A faithful, open-source rebuild, now made for macOS 27.",
+    "sub": "Ice 2 hides the menu bar items you don't need. Each item is shown or hidden, and the hidden ones wait in the Ice Bar under the Ice icon. You can also set the order of the menu bar and save your choices as profiles. A faithful, open-source rebuild, now made for macOS 27.",
     "demo_caption": "A Mac menu bar managed by Ice 2: rarely used icons are hidden, while the clock, battery, Wi-Fi and Control Center stay visible.",
-    "feat1_h": "Show or hide each item", "feat1_p": "Choose Show or Hide for each menu bar item in Settings. On macOS 27 the choice covers all of an app's icons.",
+    "feat1_h": "Show or hide each item", "feat1_p": "Choose Show or Hide for each app or macOS item in Settings. Ice 2 uses macOS's own switches, so only the icons you choose go away. To hide apps, you choose one folder, once. Some items can't be hidden, including Weather, Spotlight and the Input Menu.",
     "feat2_h": "The Ice Bar", "feat2_p": "Click the Ice icon to see your hidden items in a panel under it. Click one to open its menu.",
-    "feat3_h": "One order", "feat3_p": "Drag items in the Ice Bar or in Settings. Both keep the same order.",
-    "promise_macos": "macOS 27, or 26 with 2.17.1",
+    "feat3_h": "Order and profiles", "feat3_p": "Drag icons in Settings, or Command-drag them in the menu bar itself. The menu bar follows your order once you choose a second folder. Save your choices and order as named profiles, and switch between them yourself in Settings or from the Ice icon.",
+    "promise_macos": "macOS 27.3.1 or later (3.3.2 for older 27, 2.17.1 for 26)",
     "support_body": "I maintain Ice 2 for free in my spare time. Questions, bug reports and feature requests are genuinely welcome — open an issue on GitHub and I'll take a look.",
     "credit_body": "Ice 2 is an independent, open-source rebuild of <strong><a href=\"https://github.com/jordanbaird/Ice\">Ice</a></strong>, the menu bar manager originally created by <strong>Jordan Baird</strong>. This fork, actively maintained by Teddy Chan, carries it forward to modern macOS.",
     "faq": [
-      {"q": "What does Ice 2 do?", "a": "Ice 2 hides the menu bar items you don't need so your menu bar stays clean. Hidden items wait in the Ice Bar: click the Ice icon, then click an item to open its menu."},
+      {"q": "What does Ice 2 do?", "a": "Ice 2 hides the menu bar items you don't need so your menu bar stays clean. Hidden items wait in the Ice Bar: click the Ice icon, then click an item to open its menu. You can also set the order of the menu bar, and save your choices as named profiles that you switch by hand. Some items can't be hidden, including Weather, Spotlight and the Input Menu."},
       {"q": "How do I install Ice 2?", "a": "Download from the latest GitHub release and drag it to Applications, or install with Homebrew: brew install --cask teddychan/tap/ice-2."},
-      {"q": "What do I need to run Ice 2?", "a": "Ice 2 3.0 needs a Mac with Apple silicon running macOS 27 or later. On macOS 26, Ice 2 2.17.1 stays available on the GitHub releases page."},
+      {"q": "What do I need to run Ice 2?", "a": "Ice 2 3.4.0 needs a Mac with Apple silicon running macOS 27.3.1 or later. On an older macOS 27, use Ice 2 3.3.2. On macOS 26, use Ice 2 2.17.1. Both stay available on the GitHub releases page. Ice 2 also needs one permission, which macOS now calls System & App Protection Override. Two folders are optional, and you choose each one once: the first lets Ice 2 hide apps, the second lets it change the order of the menu bar."},
       {"q": "Is this the original Ice?", "a": "It is an independent, open-source rebuild of Ice (originally by Jordan Baird), carried forward to modern macOS under GPLv3."},
-      {"q": "Can I back up or sync my Ice 2 settings?", "a": "Yes. In Settings ▸ Backup & Restore, choose a backup folder and click Back Up Now. Ice 2 saves every setting: launch at login, the language, whether the Ice icon shows in the menu bar, which items are shown or hidden, and their order. Restore any backup with one click. Point the backup folder at Dropbox, iCloud Drive, or Google Drive to sync your settings across Macs or set up a new Mac."}
+      {"q": "Can I back up or sync my Ice 2 settings?", "a": "Yes. In Settings ▸ Backup & Restore, choose a backup folder and click Back Up Now. Ice 2 saves every setting: launch at login, the language, whether the Ice icon shows in the menu bar, which items are shown, hidden or invisible, their order, and your profiles. Restore any backup with one click. Point the backup folder at Dropbox, iCloud Drive, or Google Drive to sync your settings across Macs or set up a new Mac. Permission to open the two folders isn't in a backup, so you choose them again on each Mac."}
     ]
   },
   "clipmenu-2": {

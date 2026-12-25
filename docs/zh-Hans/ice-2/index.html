@@ -21,7 +21,7 @@
   </script>
   <script src="/shared/consent.js?v=0058cbb5" defer></script>
   <title>Ice 2 — 适用于 Mac 的菜单栏管理工具，专为 macOS 27 重塑</title>
-  <meta name="description" content="Ice 2 是一款免费开源的 Mac 菜单栏管理工具。隐藏你不需要的菜单栏项目，在 Ice Bar 中一键打开它们。专为 macOS 27 重塑。">
+  <meta name="description" content="Ice 2 是一款免费开源的 Mac 菜单栏管理工具。隐藏你不需要的项目，设定菜单栏的顺序，并存储为配置。适用于 macOS 27.3.1 或更高版本。">
   <link rel="canonical" href="https://www.dragonapp.com/zh-Hans/ice-2/">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="/dragon.svg">
@@ -39,12 +39,12 @@
   <meta property="og:locale" content="zh_CN">
   <meta property="og:url" content="https://www.dragonapp.com/zh-Hans/ice-2/">
   <meta property="og:title" content="Ice 2 — 适用于 Mac 的菜单栏管理工具，专为 macOS 27 重塑">
-  <meta property="og:description" content="Ice 2 是一款免费开源的 Mac 菜单栏管理工具。隐藏你不需要的菜单栏项目，在 Ice Bar 中一键打开它们。专为 macOS 27 重塑。">
+  <meta property="og:description" content="Ice 2 是一款免费开源的 Mac 菜单栏管理工具。隐藏你不需要的项目，设定菜单栏的顺序，并存储为配置。适用于 macOS 27.3.1 或更高版本。">
   <meta property="og:image" content="https://www.dragonapp.com/icon-512.png">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ice 2 — 适用于 Mac 的菜单栏管理工具，专为 macOS 27 重塑">
-  <meta name="twitter:description" content="Ice 2 是一款免费开源的 Mac 菜单栏管理工具。隐藏你不需要的菜单栏项目，在 Ice Bar 中一键打开它们。专为 macOS 27 重塑。">
+  <meta name="twitter:description" content="Ice 2 是一款免费开源的 Mac 菜单栏管理工具。隐藏你不需要的项目，设定菜单栏的顺序，并存储为配置。适用于 macOS 27.3.1 或更高版本。">
   <meta name="twitter:image" content="https://www.dragonapp.com/icon-512.png">
 
   <link rel="stylesheet" href="/shared/dragon.css?v=bddd12ec">
@@ -57,11 +57,11 @@
     {
       "@type": "SoftwareApplication",
       "name": "Ice 2",
-      "description": "Ice 2 是一款免费开源的 Mac 菜单栏管理工具。隐藏你不需要的菜单栏项目，在 Ice Bar 中一键打开它们。专为 macOS 27 重塑。",
+      "description": "Ice 2 是一款免费开源的 Mac 菜单栏管理工具。隐藏你不需要的项目，设定菜单栏的顺序，并存储为配置。适用于 macOS 27.3.1 或更高版本。",
       "url": "https://www.dragonapp.com/zh-Hans/ice-2/",
       "image": "https://www.dragonapp.com/icon-512.png",
       "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "macOS 27",
+      "operatingSystem": "macOS 27.3.1",
       "inLanguage": "zh-Hans",
       "downloadUrl": "https://github.com/teddychan/ice-2-macos/releases/latest",
       "softwareLicense": "https://github.com/teddychan/ice-2-macos/blob/main/LICENSE",
@@ -102,7 +102,7 @@
           "name": "Ice 2 有什么用？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ice 2 隐藏你不需要的菜单栏项目，让菜单栏保持整洁。隐藏的项目待在 Ice Bar 里：点击 Ice 图标，再点击某个项目即可打开它的菜单。"
+            "text": "Ice 2 隐藏你不需要的菜单栏项目，让菜单栏保持整洁。隐藏的项目待在 Ice Bar 里：点击 Ice 图标，再点击某个项目即可打开它的菜单。你还可以设定菜单栏的顺序，并将你的选择存储为有名称的配置，手动切换。有些项目无法隐藏，包括“天气”、“聚焦”和输入法菜单。"
           }
         },
         {
@@ -118,7 +118,7 @@
           "name": "运行 Ice 2 需要什么条件？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ice 2 3.0 需要一台搭载 Apple 芯片、运行 macOS 27 或更高版本的 Mac。在 macOS 26 上，仍可从 GitHub 发布页获取 Ice 2 2.17.1。"
+            "text": "Ice 2 3.4.0 需要一台搭载 Apple 芯片、运行 macOS 27.3.1 或更高版本的 Mac。在较早的 macOS 27 上，请使用 Ice 2 3.3.2；在 macOS 26 上，请使用 Ice 2 2.17.1。两者仍可从 GitHub 发布页获取。Ice 2 还需要一项权限，macOS 现在称之为“系统与App保护覆盖”。另有两个可选的文件夹，各选取一次即可：第一个让 Ice 2 可以隐藏 App，第二个让它可以更改菜单栏的顺序。"
           }
         },
         {
@@ -134,7 +134,7 @@
           "name": "我可以备份或同步 Ice 2 的设置吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "可以。在 Settings ▸ Backup & Restore 中选择一个备份文件夹，然后点击 Back Up Now。Ice 2 会保存所有设置：登录时启动、语言、是否在菜单栏显示 Ice 图标、哪些项目显示或隐藏，以及它们的顺序。你可以一键还原任意备份。把备份文件夹指向 Dropbox、iCloud Drive 或 Google Drive，即可在多台 Mac 之间同步设置，或为一台新 Mac 完成设置。"
+            "text": "可以。在 Settings ▸ Backup & Restore 中选择一个备份文件夹，然后点击 Back Up Now。Ice 2 会保存所有设置：登录时启动、语言、是否在菜单栏显示 Ice 图标、哪些项目显示、隐藏或不可见，它们的顺序，以及你的配置。你可以一键还原任意备份。把备份文件夹指向 Dropbox、iCloud Drive 或 Google Drive，即可在多台 Mac 之间同步设置，或为一台新 Mac 完成设置。打开那两个文件夹的权限不在备份中，因此需要在每台 Mac 上重新选取。"
           }
         }
       ]
@@ -200,7 +200,7 @@
       </div>
       <p><span class="eyebrow">macOS 上的菜单栏管理工具</span></p>
       <h1>整理你的菜单栏——回归现代 macOS</h1>
-      <p class="sub">Ice 2 隐藏你不需要的菜单栏项目。每个项目要么显示、要么隐藏，隐藏的项目会待在 Ice 图标下方的 Ice Bar 里。忠于原作的开源重塑，现为 macOS 27 打造。</p>
+      <p class="sub">Ice 2 隐藏你不需要的菜单栏项目。每个项目要么显示、要么隐藏，隐藏的项目会待在 Ice 图标下方的 Ice Bar 里。你还可以设定菜单栏的顺序，并将你的选择存储为配置。忠于原作的开源重塑，现为 macOS 27 打造。</p>
       <div class="cta-row">
         <a class="btn btn-github" href="https://github.com/teddychan/ice-2-macos/releases/latest">
           <svg viewBox="0 0 24 24"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C18.5 4.3 19.5 4.6 19.5 4.6c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.6 18.4.5 12 .5z"/></svg>
@@ -208,7 +208,7 @@
         </a>
         <a class="btn btn-primary" href="#download">获取方式</a>
       </div>
-      <p class="req">macOS 27；macOS 26 可用 2.17.1 · 8 种语言 · 3 种渠道</p>
+      <p class="req">macOS 27.3.1 或更高版本（较早的 27 用 3.3.2，26 用 2.17.1） · 8 种语言 · 3 种渠道</p>
     </div>
   </header>
 
@@ -238,7 +238,7 @@
         <div class="feature">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
           <h3>逐项显示或隐藏</h3>
-          <p>在设置中为每个菜单栏项目选择显示或隐藏。在 macOS 27 上，这一选择会作用于该应用的所有图标。</p>
+          <p>在设置中为每个 App 或 macOS 项目选择显示或隐藏。Ice 2 使用 macOS 自己的开关，因此只有你选择的图标会消失。若要隐藏 App，需要选取一个文件夹，只需一次。有些项目无法隐藏，包括“天气”、“聚焦”和输入法菜单。</p>
         </div>
         <div class="feature">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="6" rx="2"/><rect x="2" y="14" width="20" height="6" rx="2"/></svg></div>
@@ -247,8 +247,8 @@
         </div>
         <div class="feature">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5c-7 0-10 7-10 7s3 7 10 7 10-7 10-7-3-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
-          <h3>统一的顺序</h3>
-          <p>在 Ice Bar 或设置中拖动项目，两处始终保持相同的顺序。</p>
+          <h3>顺序与配置</h3>
+          <p>在设置中拖动图标，或按住 Command 键直接在菜单栏中拖动。选取第二个文件夹后，菜单栏就会跟随你的顺序。将你的选择和顺序存储为有名称的配置，并在设置中或通过 Ice 图标自行切换。</p>
         </div>
       </div>
     </div>
@@ -309,7 +309,7 @@
   <!-- PROMISE -->
   <div class="container">
     <div class="promise">
-      <span class="promise-chip">macOS 27；macOS 26 可用 2.17.1</span>
+      <span class="promise-chip">macOS 27.3.1 或更高版本（较早的 27 用 3.3.2，26 用 2.17.1）</span>
       <span class="promise-chip">8 种语言</span>
       <span class="promise-chip">3 种渠道</span>
       <span class="promise-chip">免费·开源</span>

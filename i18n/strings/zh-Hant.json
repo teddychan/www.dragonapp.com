@@ -128,9 +128,9 @@
     "ice_faq1_q": "點樣安裝 Ice 2？",
     "ice_faq1_a": "由<a href=\"https://github.com/teddychan/ice-2/releases/latest\">最新版本</a>下載並拖至「應用程式」資料夾，或者執行 <code>brew install --cask teddychan/tap/ice-2</code>。",
     "ice_faq2_q": "點樣隱藏同顯示選單列項目？",
-    "ice_faq2_a": "在 Settings ▸ General 中為每個項目選擇顯示或隱藏。隱藏的項目待在 Ice Bar 裡：點按 Ice 2 圖示打開它，再點按某個項目即可打開它的選單。",
+    "ice_faq2_a": "在 Settings ▸ General 中，將圖示拖到「已隱藏」或「已顯示」，或點按圖示並選擇隱藏或顯示。若要隱藏 App，請在那裡點按「允許…」，然後選擇 Ice 2 打開的檔案夾，只需一次。隱藏的項目待在 Ice Bar 裡：點按 Ice 2 圖示打開它，再點按某個項目即可打開它的選單。有些項目無法隱藏，包括「天氣」、Spotlight 和輸入法選單。",
     "ice_faq3_q": "執行 Ice 2 需要乜嘢？",
-    "ice_faq3_a": "Ice 2 3.0 需要一部配備 Apple 晶片、執行 macOS 27 或以上的 Mac。在 macOS 26 上，請使用 <a href=\"https://github.com/teddychan/ice-2-macos/releases/tag/v2.17.1\">Ice 2 2.17.1</a>。",
+    "ice_faq3_a": "Ice 2 3.4.0 需要一部配備 Apple 晶片、執行 macOS 27.3.1 或以上的 Mac。在較舊的 macOS 27 上，請使用 <a href=\"https://github.com/teddychan/ice-2-macos/releases/tag/v3.3.2\">Ice 2 3.3.2</a>；在 macOS 26 上，請使用 <a href=\"https://github.com/teddychan/ice-2-macos/releases/tag/v2.17.1\">Ice 2 2.17.1</a>。Ice 2 還需要一項權限，macOS 現在稱之為「覆蓋系統與App防護」。另有兩個選用的檔案夾，各選擇一次即可：第一個讓 Ice 2 可以隱藏 App，第二個讓它可以更改選單列的順序。",
     "ice_faq4_q": "點樣解除安裝 Ice 2？",
     "ice_faq4_a": "執行 <code>brew uninstall --cask ice-2</code>，或者退出 Ice 2 並將它從「應用程式」拖至垃圾桶。",
     "ice_link_home": "Ice 2 主頁",
@@ -180,23 +180,23 @@
   },
   "ice-2": {
     "title": "Ice 2 — Mac 選單列管理工具，為 macOS 27 重新打造",
-    "description": "Ice 2 是一款免費、開源的 Mac 選單列管理工具。隱藏你不需要的選單列項目，在 Ice Bar 中一按即可打開它們。為 macOS 27 重新打造。",
+    "description": "Ice 2 是一款免費、開源的 Mac 選單列管理工具。隱藏你不需要的項目，設定選單列的順序，並儲存為設定檔。適用於 macOS 27.3.1 或以上版本。",
     "eyebrow": "macOS 的選單列管理工具",
     "h1": "整理你的選單列 — 重回現代 macOS",
-    "sub": "Ice 2 隱藏你不需要的選單列項目。每個項目不是顯示就是隱藏，隱藏的項目會待在 Ice 圖示下方的 Ice Bar 裡。忠實的開源重製版，現為 macOS 27 打造。",
+    "sub": "Ice 2 隱藏你不需要的選單列項目。每個項目不是顯示就是隱藏，隱藏的項目會待在 Ice 圖示下方的 Ice Bar 裡。你還可以設定選單列的順序，並將你的選擇儲存為設定檔。忠實的開源重製版，現為 macOS 27 打造。",
     "demo_caption": "由 Ice 2 管理的 Mac 選單列：不常用的圖示已隱藏，時鐘、電池、Wi-Fi 和控制中心則保持可見。",
-    "feat1_h": "逐項顯示或隱藏", "feat1_p": "在設定中為每個選單列項目選擇顯示或隱藏。在 macOS 27 上，這個選擇會套用到該 App 的所有圖示。",
+    "feat1_h": "逐項顯示或隱藏", "feat1_p": "在設定中為每個 App 或 macOS 項目選擇顯示或隱藏。Ice 2 使用 macOS 本身的開關，因此只有你選擇的圖示會消失。若要隱藏 App，需要選擇一個檔案夾，只需一次。有些項目無法隱藏，包括「天氣」、Spotlight 和輸入法選單。",
     "feat2_h": "Ice Bar", "feat2_p": "點按 Ice 圖示，即可在其下方的面板中看到隱藏的項目。點按其中一項即可打開它的選單。",
-    "feat3_h": "同一個順序", "feat3_p": "在 Ice Bar 或設定中拖動項目，兩處都會保持相同的順序。",
-    "promise_macos": "macOS 27；macOS 26 可用 2.17.1",
+    "feat3_h": "順序與設定檔", "feat3_p": "在設定中拖動圖示，或按住 Command 鍵直接在選單列中拖動。選擇第二個檔案夾後，選單列就會跟隨你的順序。將你的選擇和順序儲存為有名稱的設定檔，並在設定中或透過 Ice 圖示自行切換。",
+    "promise_macos": "macOS 27.3.1 或以上（較舊的 27 用 3.3.2，26 用 2.17.1）",
     "support_body": "我在業餘時間免費維護 Ice 2。問題、錯誤回報和功能建議都非常歡迎 — 在 GitHub 開立 issue，我會查看。",
     "credit_body": "Ice 2 是 <strong><a href=\"https://github.com/jordanbaird/Ice\">Ice</a></strong> 的獨立開源重製版，原版選單列管理工具由 <strong>Jordan Baird</strong> 創作。此 fork 由 Teddy Chan 積極維護，把它帶到現代 macOS。",
     "faq": [
-      {"q": "Ice 2 有甚麼功能？", "a": "Ice 2 隱藏你不需要的選單列項目，讓選單列保持整潔。隱藏的項目待在 Ice Bar 裡：點按 Ice 圖示，再點按某個項目即可打開它的選單。"},
+      {"q": "Ice 2 有甚麼功能？", "a": "Ice 2 隱藏你不需要的選單列項目，讓選單列保持整潔。隱藏的項目待在 Ice Bar 裡：點按 Ice 圖示，再點按某個項目即可打開它的選單。你還可以設定選單列的順序，並將你的選擇儲存為有名稱的設定檔，手動切換。有些項目無法隱藏，包括「天氣」、Spotlight 和輸入法選單。"},
       {"q": "如何安裝 Ice 2？", "a": "從最新的 GitHub 發佈版下載並拖至「應用程式」資料夾，或以 Homebrew 安裝：brew install --cask teddychan/tap/ice-2。"},
-      {"q": "執行 Ice 2 需要甚麼？", "a": "Ice 2 3.0 需要一部配備 Apple 晶片、執行 macOS 27 或以上的 Mac。在 macOS 26 上，仍可從 GitHub 發佈頁取得 Ice 2 2.17.1。"},
+      {"q": "執行 Ice 2 需要甚麼？", "a": "Ice 2 3.4.0 需要一部配備 Apple 晶片、執行 macOS 27.3.1 或以上的 Mac。在較舊的 macOS 27 上，請使用 Ice 2 3.3.2；在 macOS 26 上，請使用 Ice 2 2.17.1。兩者仍可從 GitHub 發佈頁取得。Ice 2 還需要一項權限，macOS 現在稱之為「覆蓋系統與App防護」。另有兩個選用的檔案夾，各選擇一次即可：第一個讓 Ice 2 可以隱藏 App，第二個讓它可以更改選單列的順序。"},
       {"q": "這是原版 Ice 嗎？", "a": "這是 Ice（原版由 Jordan Baird 創作）的獨立開源重製版，以 GPLv3 授權延續到現代 macOS。"},
-      {"q": "我可以備份或同步 Ice 2 的設定嗎？", "a": "可以。在 Settings ▸ Backup & Restore 中選擇一個備份資料夾，然後點按 Back Up Now。Ice 2 會儲存所有設定：登入時啟動、語言、是否在選單列顯示 Ice 圖示、哪些項目顯示或隱藏，以及它們的順序。你只需點按一下即可還原任何備份。把備份資料夾指向 Dropbox、iCloud Drive 或 Google Drive，即可在多部 Mac 之間同步設定，或設定一部新的 Mac。"}
+      {"q": "我可以備份或同步 Ice 2 的設定嗎？", "a": "可以。在 Settings ▸ Backup & Restore 中選擇一個備份資料夾，然後點按 Back Up Now。Ice 2 會儲存所有設定：登入時啟動、語言、是否在選單列顯示 Ice 圖示、哪些項目顯示、隱藏或不可見，它們的順序，以及你的設定檔。你只需點按一下即可還原任何備份。把備份資料夾指向 Dropbox、iCloud Drive 或 Google Drive，即可在多部 Mac 之間同步設定，或設定一部新的 Mac。打開那兩個檔案夾的權限不在備份中，因此需要在每部 Mac 上重新選擇。"}
     ]
   },
   "clipmenu-2": {
